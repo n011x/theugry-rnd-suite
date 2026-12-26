@@ -1,0 +1,209 @@
+{
+  "updated": "2026-12-27",
+  "source_archives_sha256": {
+    "theugry-kinetic-resonance.zip": "78665cbdf4da41e815f81cd05f2dc10abfd6bd3dd4320e3c6a999a3129d47987",
+    "theugry-ichor-convergence.zip": "e2cd81744bfa6a67fc2c6b8caa1a0cd18385a5a0181d0e93a612715f636ac008"
+  },
+  "files": [
+    {
+      "path": "blockbench/Снимок экрана 2026-12-23 в 02.37.41.webp",
+      "sha256": "e13f4ee01c525be5ba8d4cab4881cfaecc615a8e339a8cb125ea30203d2ca416",
+      "size_bytes": 125270,
+      "source_filename": "Снимок экрана 2026-12-23 в 02.37.41.webp",
+      "origin": "2026-12-23 Ichor archive; shared with kinetic archive",
+      "status": "current-model-evidence",
+      "aliases": []
+    },
+    {
+      "path": "blockbench/Снимок экрана 2026-12-23 в 02.37.54.webp",
+      "sha256": "4418322607d3ac87494e4a37752ff1b275bd6db1b7a58a1d1211f4c6c1f175d9",
+      "size_bytes": 135794,
+      "source_filename": "Снимок экрана 2026-12-23 в 02.37.54.webp",
+      "origin": "2026-12-23 Ichor archive; shared with kinetic archive",
+      "status": "current-model-evidence",
+      "aliases": []
+    },
+    {
+      "path": "blockbench/Снимок экрана 2026-12-23 в 02.38.02.webp",
+      "sha256": "2f247b4a34230fd00ba809b1f10b8dc51f3572890947fa93828dca58f1a9bb01",
+      "size_bytes": 137266,
+      "source_filename": "Снимок экрана 2026-12-23 в 02.38.02.webp",
+      "origin": "2026-12-23 Ichor archive; shared with kinetic archive",
+      "status": "current-model-evidence",
+      "aliases": []
+    },
+    {
+      "path": "blockbench/Снимок экрана 2026-12-23 в 02.38.09.webp",
+      "sha256": "7cb11747d44b8026c9698090faa2ad1b6267450ce9d47dccb81bd9b900c606c6",
+      "size_bytes": 48626,
+      "source_filename": "Снимок экрана 2026-12-23 в 02.38.09.webp",
+      "origin": "2026-12-23 Ichor archive; shared with kinetic archive",
+      "status": "current-model-evidence",
+      "aliases": []
+    },
+    {
+      "path": "concepts/Combining_armor_concept_references_8087e9a4 (1).webp",
+      "sha256": "fc41b64f7c4753bf45c8cf74473833a1774c6ab53495cf89f5dbf4e0c8cca8cd",
+      "size_bytes": 169640,
+      "source_filename": "Combining_armor_concept_references_8087e9a4 (1).webp",
+      "origin": "2026-12-23 Ichor archive; shared with kinetic archive",
+      "status": "historical-supporting-reference",
+      "aliases": [
+        "Combining_armor_concept_references_8087e9a4 (2).webp"
+      ]
+    },
+    {
+      "path": "concepts/Create_Minecraft_armor_icon_sprites_98986607.webp",
+      "sha256": "dbc5243087486210a85d5222f5c448bde3f6a5c5d399254a0e5c92bbfdbb3a40",
+      "size_bytes": 188160,
+      "source_filename": "Create_Minecraft_armor_icon_sprites_98986607.webp",
+      "origin": "2026-12-23 Ichor archive; shared with kinetic archive",
+      "status": "historical-supporting-reference",
+      "aliases": []
+    },
+    {
+      "path": "concepts/Create_armored_character_turnaro…_c83e7677 (1).webp",
+      "sha256": "5c341f41d2aa84083d83acef85391c71c4d73958d5cbf82cd378c295b033f1e3",
+      "size_bytes": 111258,
+      "source_filename": "Create_armored_character_turnaro…_c83e7677 (1).webp",
+      "origin": "2026-12-23 Ichor archive; shared with kinetic archive",
+      "status": "historical-supporting-reference",
+      "aliases": []
+    },
+    {
+      "path": "concepts/Minecraft_armor_VFX_concept_sheet_4993011f.webp",
+      "sha256": "0ba0ca94116827eb90b2a58ff83d2a79df43eb059f3321522507745725ba179f",
+      "size_bytes": 263584,
+      "source_filename": "Minecraft_armor_VFX_concept_sheet_4993011f.webp",
+      "origin": "2026-12-23 Ichor archive; shared with kinetic archive",
+      "status": "historical-supporting-reference",
+      "aliases": []
+    },
+    {
+      "path": "concepts/Minecraft_armor_VFX_concept_sheet_f0f28977.webp",
+      "sha256": "6e7ba1e1180432b6181f9d90ddadd80795e0fa4d4fd82ec88119c029feb5d18d",
+      "size_bytes": 249382,
+      "source_filename": "Minecraft_armor_VFX_concept_sheet_f0f28977.webp",
+      "origin": "2026-12-23 Ichor archive; shared with kinetic archive",
+      "status": "historical-supporting-reference",
+      "aliases": []
+    },
+    {
+      "path": "concepts/Refine_Ichor_Matrix_reference_sheet_653c2173 (1).webp",
+      "sha256": "98b71a121da75ca4d73a4df266bb2cc9a3e3612078f3901827f52dfd9b5d077f",
+      "size_bytes": 241320,
+      "source_filename": "Refine_Ichor_Matrix_reference_sheet_653c2173 (1).webp",
+      "origin": "2026-12-23 Ichor archive; shared with kinetic archive",
+      "status": "historical-supporting-reference",
+      "aliases": []
+    },
+    {
+      "path": "concepts/Refining_Minecraft_armor_design_…_727881e5 (1).webp",
+      "sha256": "e61575ab6b763b0c6f4155671d4fad12893190b597bb3504f9900a1a1e7bbbd5",
+      "size_bytes": 150338,
+      "source_filename": "Refining_Minecraft_armor_design_…_727881e5 (1).webp",
+      "origin": "2026-12-23 Ichor archive; shared with kinetic archive",
+      "status": "historical-supporting-reference",
+      "aliases": []
+    },
+    {
+      "path": "details/Снимок экрана 2026-12-23 в 02.12.45.webp",
+      "sha256": "18abf90a49a9add42fc7be10454ef55b3e7c7f38bb1f298f74d90666efad3d21",
+      "size_bytes": 45074,
+      "source_filename": "Снимок экрана 2026-12-23 в 02.12.45.webp",
+      "origin": "2026-12-23 Ichor archive; shared with kinetic archive",
+      "status": "historical-supporting-reference",
+      "aliases": []
+    },
+    {
+      "path": "details/Снимок экрана 2026-12-23 в 02.12.59.webp",
+      "sha256": "0fd3bcdbfe93455f0935ed242c725b3729c5dcb9bc6c2348ebb4b5c51effcb57",
+      "size_bytes": 10116,
+      "source_filename": "Снимок экрана 2026-12-23 в 02.12.59.webp",
+      "origin": "2026-12-23 Ichor archive; shared with kinetic archive",
+      "status": "historical-supporting-reference",
+      "aliases": []
+    },
+    {
+      "path": "kinetic/primary/armor-energy-states.webp",
+      "sha256": "54ef1952d45ff2b80b1dacf5211b9cb0a1b1f5311603e9da0aca5abcfc0402b2",
+      "size_bytes": 282326,
+      "source_filename": "Armor_kinetic_energy_states_sheet_49ea08fe.webp",
+      "origin": "user-provided ChatGPT file 2026-12-27 Moscow",
+      "status": "recommended-reference",
+      "usage": "Kinetic — предлагаемый базовый лист фаз: idle, 25%, 55%, ready, armed, cooldown. Проценты/свечение художественные, не runtime параметры.",
+      "aliases": [
+        "Armor_kinetic_energy_states_sheet_49ea08fe (1).webp"
+      ]
+    },
+    {
+      "path": "kinetic/alternatives/discharge-training-target.webp",
+      "sha256": "17ff7d5836b9f63d65e8e448aba227bdbb368373ecda26d37bca7685d6750551",
+      "size_bytes": 245152,
+      "source_filename": "Character_performing_sword_strik…_4c7b4454.webp",
+      "origin": "user-provided ChatGPT file 2026-12-27 Moscow",
+      "status": "alternative",
+      "usage": "Kinetic — альтернатива: тренировочная цель, фазы и читаемость.",
+      "aliases": []
+    },
+    {
+      "path": "kinetic/alternatives/discharge-zombie.webp",
+      "sha256": "919371bb1fd2b70b34d067975c0650183642187469a50025f51166609667646a",
+      "size_bytes": 244708,
+      "source_filename": "Character_performing_sword_strik…_c6fe789e.webp",
+      "origin": "user-provided ChatGPT file 2026-12-27 Moscow",
+      "status": "alternative",
+      "usage": "Kinetic — альтернатива: ракурс/реальное окружение, зомби. Не смешивать с основным эффектом автоматически.",
+      "aliases": []
+    },
+    {
+      "path": "kinetic/primary/discharge-storyboard.webp",
+      "sha256": "7a772c63297401c2844062af45411b175d01773257212519e8ae83712dd3dfad",
+      "size_bytes": 259996,
+      "source_filename": "Character_performing_sword_strik…_e29816aa.webp",
+      "origin": "user-provided ChatGPT file 2026-12-27 Moscow",
+      "status": "recommended-reference",
+      "usage": "Kinetic — предлагаемый основной storyboard: sword impact → compression → объёмная сферическая мембрана → dissipation. Не подтверждает игровые тайминги.",
+      "aliases": []
+    },
+    {
+      "path": "ichor/primary/arcane-state-sequence.webp",
+      "sha256": "a946f6fa8068b8356dc6dcbbe96c90b95d07b5b4e1bd9d57207460898ffa8771",
+      "size_bytes": 270268,
+      "source_filename": "Magical_armor_VFX_concept_sheet_79959aab.webp",
+      "origin": "user-provided ChatGPT file 2026-12-27 Moscow",
+      "status": "recommended-reference",
+      "usage": "Convergence — golden idle → actual Thaumcraft → stabilization. Цвета аспекта иллюстративны; матрица следует спецификации.",
+      "aliases": []
+    },
+    {
+      "path": "ichor/alternatives/violet-ascension.webp",
+      "sha256": "d687a795bb8f96f81ebf75a4c1d1a9991e3c29ace9e78451685218f93f9e93c9",
+      "size_bytes": 163620,
+      "source_filename": "Minecraft_armor_design_concept_3a20aaed.webp",
+      "origin": "user-provided ChatGPT file 2026-12-27 Moscow",
+      "status": "alternative",
+      "usage": "Ichor — альтернативный арт; материал/силуэт только как сравнение. Не использовать фиолетовый idle и новую матрицу.",
+      "aliases": []
+    },
+    {
+      "path": "kinetic/primary/vfx-engineering.webp",
+      "sha256": "905cc8eddff242823f1a978c7f11b53b4c3ce9679946785b62202a640fc5fb9b",
+      "size_bytes": 208620,
+      "source_filename": "VFX_engineering_reference_sheet_…_192cc8d8.webp",
+      "origin": "user-provided ChatGPT file 2026-12-27 Moscow",
+      "status": "recommended-reference",
+      "usage": "Kinetic — предлагаемый engineering-лист оболочки, волокон, локальной оптики и многовидовой геометрии; не готовый шейдер, не budget.",
+      "aliases": []
+    },
+    {
+      "path": "technical/kinetic-shell.svg",
+      "sha256": "9819a69adf164297f877de89d0e7b70ba73f0c68feb5add8c262f0c23c937f57",
+      "size_bytes": 4062,
+      "source_filename": "kinetic-shell.svg",
+      "origin": "Kinetic archive",
+      "status": "technical-schematic",
+      "aliases": []
+    }
+  ]
+}

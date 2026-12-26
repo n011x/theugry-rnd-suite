@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680">
+  <defs>
+    <radialGradient id="shell"><stop offset="0" stop-color="#b875ff" stop-opacity="0"/><stop offset=".76" stop-color="#b875ff" stop-opacity=".04"/><stop offset=".91" stop-color="#9b55e6" stop-opacity=".13"/><stop offset="1" stop-color="#d5b4ff" stop-opacity=".55"/></radialGradient>
+    <linearGradient id="pulse"><stop stop-color="#5d329e"/><stop offset=".65" stop-color="#d5b4ff"/><stop offset="1" stop-color="#9b55e6" stop-opacity=".05"/></linearGradient>
+    <clipPath id="s"><circle cx="345" cy="315" r="220"/></clipPath>
+  </defs>
+  <rect width="1120" height="680" fill="#14141b"/>
+  <g font-family="Arial,sans-serif" fill="#f3edf9">
+    <text x="42" y="46" font-size="26" font-weight="bold">KINETIC RESONANCE · shell structure</text>
+    <text x="42" y="73" font-size="14" fill="#b9b1c6">Technical schematic only · not final armor art</text>
+    <g stroke="#383340" stroke-width="1"><path d="M75 315H615M345 95V535" stroke-dasharray="4 5"/><path d="M85 555H607"/></g>
+    <circle cx="345" cy="315" r="220" fill="url(#shell)" stroke="#b785ee" stroke-opacity=".65" stroke-width="2"/>
+    <g clip-path="url(#s)" fill="none" stroke="#a56be6" stroke-opacity=".38" stroke-width="2">
+      <path d="M120 275Q185 97 336 111T565 313Q498 440 333 503T124 318"/>
+      <path d="M172 150Q330 260 555 200Q454 119 326 107"/>
+      <path d="M131 363Q261 477 523 400Q582 332 547 244"/>
+      <path d="M284 99Q163 221 159 358T397 530"/>
+      <path d="M423 112Q550 240 499 404T290 532"/>
+      <path d="M126 297Q233 196 344 182T562 270"/>
+      <path d="M149 423Q325 334 563 325"/>
+      <path d="M164 184Q398 243 535 428"/>
+      <path d="M211 471Q273 332 458 134"/>
+      <path d="M205 139Q382 104 472 176T540 385"/>
+    </g>
+    <g fill="#28252f" stroke="#777183" stroke-width="2">
+      <rect x="320" y="229" width="50" height="52" rx="3"/>
+      <rect x="306" y="281" width="77" height="103" rx="2"/>
+      <rect x="277" y="281" width="29" height="94" rx="2"/>
+      <rect x="383" y="281" width="29" height="94" rx="2"/>
+      <path d="M308 384H343V459H308ZM348 384H383V459H348Z"/>
+    </g>
+    <circle cx="345" cy="314" r="13" fill="#9b55e6" stroke="#d5b4ff" stroke-width="3"/><circle cx="345" cy="314" r="27" stroke="#a778ed" stroke-opacity=".5" fill="none"/>
+    <g stroke="#d5b4ff" fill="none" stroke-width="1.5" stroke-dasharray="5 6" opacity=".8"><path d="M345 314L544 225"/><path d="M345 314L199 150"/><path d="M345 314L210 474"/></g>
+    <g font-size="15" font-weight="bold"><text x="82" y="584">Hollow, body remains legible</text><text x="82" y="609" fill="#b9b1c6" font-weight="normal">Fixed chest center · candidate R = 3.5 blocks</text></g>
+    <g stroke="#9e8bad" fill="none" stroke-width="1"><path d="M554 202L638 143H681"/><path d="M485 391L630 302H681"/><path d="M372 311L638 391H681"/></g>
+    <g font-size="20" font-weight="bold"><text x="700" y="139">Thin shell boundary</text><text x="700" y="298">Irregular fiber paths</text><text x="700" y="387">Chest origin</text></g>
+    <g font-size="15" fill="#b9b1c6">
+      <text x="700" y="164">Local refraction only if supported.</text><text x="700" y="185">Baseline: translucent edge.</text>
+      <text x="700" y="323">Curved strands share shell depth.</text><text x="700" y="344">Sparse negative space.</text>
+      <text x="700" y="412">World-fixed after validated hit.</text><text x="700" y="433">One burst; no lingering shield.</text>
+    </g>
+    <text x="700" y="493" font-size="17" font-weight="bold">Visual envelope (candidate)</text>
+    <rect x="700" y="509" width="370" height="9" rx="4" fill="url(#pulse)"/>
+    <g font-size="13" fill="#b9b1c6"><text x="700" y="543">0 ms</text><text x="744" y="543">120</text><text x="855" y="543">440</text><text x="1030" y="543">1050</text><text x="700" y="566">Pulse</text><text x="790" y="566">Expand</text><text x="949" y="566">Fade</text></g>
+    <text x="700" y="618" font-size="14" fill="#d8ac57">Gold rune frame unaffected.</text>
+  </g>
+</svg>

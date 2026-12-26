@@ -1,0 +1,880 @@
+{
+  "date": "2026-12-27",
+  "status": "development_handoff_not_production",
+  "source_revisions": {
+    "ichor": {
+      "repo": "n011x/theugry-ichor-convergence",
+      "commit": "2b6971b8fc3d763de3788fe4c9d379d1d6190b24",
+      "scope": "all 67 files; suite-specific wrappers amended"
+    },
+    "pactbound": {
+      "repo": "n011x/theugry-pactbound",
+      "commit": "b0f220b9de0cc92a05a6e76b7a0b3a66edcca35b",
+      "scope": "all 19 files; suite-specific wrappers amended"
+    },
+    "sanguine_phase2": {
+      "repo": "n011x/theugry-sanguine-ascension",
+      "commit": "48b008a0023429d89d4a0f5efb4e3da1affb1506",
+      "scope": "8 selected phase 2 and read-only dependency files; no Phase 1 development duplication"
+    },
+    "studio_runtime": {
+      "repo": "gitlab.zvenir.tech/theugry/studio",
+      "commit": "365d5bce6b3a88c4b4a1930a8f210fd1c07b1376",
+      "status": "path confirmed, bytes not included; run importer"
+    }
+  },
+  "files": [
+    {
+      "path": ".agents/skills/theugry-rnd-suite/SKILL.md",
+      "bytes": 634,
+      "sha256": "2ceee9ae89f692bac21b987171a0653a9b442ee7c97e965d10bc74fcc928fc8f",
+      "git_blob": "b3e71a593e065aa032b97ec342b6123590deadc8",
+      "provenance": "suite_new"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 58,
+      "sha256": "a4584eff950491e97aaac086fcaf9ab33df4aeffc1dc5d9300ca934fa36c8eea",
+      "git_blob": "d1892bccf15687774f6430996bcb25242b2e47a0",
+      "provenance": "suite_new"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 2832,
+      "sha256": "241c78c106a5379dcc567310477d9eda466809be1622b9a9f33f389d26cc28ca",
+      "git_blob": "2ecea657efffbe3c5f331ef4e5ddd44bf58268cd",
+      "provenance": "suite_new"
+    },
+    {
+      "path": "HERDR_START.md",
+      "bytes": 6334,
+      "sha256": "018adaa7fac795883686c03c3d270991312f55e32f716bff331b29e99f40c5e1",
+      "git_blob": "2e2940e4ac903fa554bcaf2920006dafdc87909b",
+      "provenance": "suite_new"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2510,
+      "sha256": "9d3900e823868664309a01b85e52e97fb9c6295967d4c2c0637cc055e3767b52",
+      "git_blob": "b79a69a0c50b6652a1bde7bdc4ee34f9ef5fd410",
+      "provenance": "suite_new"
+    },
+    {
+      "path": "STATUS.md",
+      "bytes": 1982,
+      "sha256": "f8e6b05c0a1c5b77f0b578a74fd31f4980bd1da2b8802ef8d06fb0909fbf3b65",
+      "git_blob": "6de421c7983a10f5dd5b00642ee62eaab45be846",
+      "provenance": "suite_new"
+    },
+    {
+      "path": "ichor/.agents/skills/ichor-convergence/SKILL.md",
+      "bytes": 3278,
+      "sha256": "ac64e8624e3bee7609454afbde0ae7f1c32ae025184133f6a0106db9266815d4",
+      "git_blob": "3ab3a9b03e634f215db78c1a5910bd4b2ccfe74f",
+      "provenance": "exact_upstream",
+      "upstream_blob": "3ab3a9b03e634f215db78c1a5910bd4b2ccfe74f"
+    },
+    {
+      "path": "ichor/.agents/skills/ichor-convergence/references/armory-methodology-snapshot.md",
+      "bytes": 17179,
+      "sha256": "23d9e497096df40e01fb5e8f9914de9fe3598150f6969c05097da79077ce2815",
+      "git_blob": "87ddaea2c884a943bbf9375c8f7e8f8909d3df51",
+      "provenance": "exact_upstream",
+      "upstream_blob": "87ddaea2c884a943bbf9375c8f7e8f8909d3df51"
+    },
+    {
+      "path": "ichor/.agents/skills/ichor-convergence/references/armory-skill-snapshot.md",
+      "bytes": 6869,
+      "sha256": "956be7e2d517fe943cf3580413b058adfc9bac6f869caec42a9b2bbbc342902d",
+      "git_blob": "35601639ed65bf0a7985e5e24e2b21a8e54ce753",
+      "provenance": "exact_upstream",
+      "upstream_blob": "35601639ed65bf0a7985e5e24e2b21a8e54ce753"
+    },
+    {
+      "path": "ichor/.agents/skills/kinetic-resonance/SKILL.md",
+      "bytes": 1949,
+      "sha256": "ae7b4057029cb19b8f8077015f4bab3650c7e3f12d9d2cbdcd5b78331998f50c",
+      "git_blob": "ed4cd6f43d55a0005f0a62793d840f15038cd992",
+      "provenance": "exact_upstream",
+      "upstream_blob": "ed4cd6f43d55a0005f0a62793d840f15038cd992"
+    },
+    {
+      "path": "ichor/.gitignore",
+      "bytes": 131,
+      "sha256": "411bc1149dfca587906f796b57975540dab8b6cbe2c940e377a61f2fe24c102e",
+      "git_blob": "4267744b8cb1bad284251ff32baa6b8c8fd9c066",
+      "provenance": "exact_upstream",
+      "upstream_blob": "4267744b8cb1bad284251ff32baa6b8c8fd9c066"
+    },
+    {
+      "path": "ichor/AGENTS.md",
+      "bytes": 6286,
+      "sha256": "23c3c092844ad034bb1f596ea89d77ba8ac177b4e3a6e95aeb51c9e16996d6ce",
+      "git_blob": "6ea823be6a5dbe3c54bef71c4bceb737366dc349",
+      "provenance": "suite_adapted",
+      "upstream_blob": "cd90e111f7ae176f46edbc517b24170f5160443a"
+    },
+    {
+      "path": "ichor/HERDR_START.md",
+      "bytes": 2479,
+      "sha256": "eb7895b139f519518ee295cedd47882ffb6a43315327e05114c6792eeba1df51",
+      "git_blob": "712ae43d90818076a95bf26b035988a8dddafc4d",
+      "provenance": "suite_adapted",
+      "upstream_blob": "15cc305c49602e6b6c7f4323551c0fdb58e019cb"
+    },
+    {
+      "path": "ichor/README.md",
+      "bytes": 2693,
+      "sha256": "3b5e4ece7ac85cd3d9d798653d74a9aaba28d1e303509bbddeee11d41ee50cea",
+      "git_blob": "165afec04e3198c007ae68826555d5e4b7aeaf8b",
+      "provenance": "exact_upstream",
+      "upstream_blob": "165afec04e3198c007ae68826555d5e4b7aeaf8b"
+    },
+    {
+      "path": "ichor/assets/README.md",
+      "bytes": 3538,
+      "sha256": "d81e228c7428641278d53d1cdbd60f9c06d4d04b33676f6c0209dbab479e5983",
+      "git_blob": "9618f01b1807e7e33e070411eb1b9cb588efc0fa",
+      "provenance": "suite_adapted",
+      "upstream_blob": "9309072df96c308bbe86b64221e73fa4252804f9"
+    },
+    {
+      "path": "ichor/assets/STUDIO_RUNTIME.md",
+      "bytes": 1344,
+      "sha256": "f112cdc260a6bb9a992c19e7ec211783c990e33ae2a55563fb6cc7f2396009f6",
+      "git_blob": "0201c464015d52de6f331f8a85fab558fe458b48",
+      "provenance": "suite_new"
+    },
+    {
+      "path": "ichor/assets/blockbench/models/awakened_ichorcloth_armor_full.bbmodel",
+      "bytes": 1639374,
+      "sha256": "b1bed6e7f8dc2d37b7de47027ed9fb0b5d406a0ae57ebbcbe10ecef616ca9efd",
+      "git_blob": "0bf962b00e69bfa4fdeaa331670098beae1fdb71",
+      "provenance": "exact_upstream",
+      "upstream_blob": "0bf962b00e69bfa4fdeaa331670098beae1fdb71"
+    },
+    {
+      "path": "ichor/assets/blockbench/models/ichorcloth_armor_full.bbmodel",
+      "bytes": 1103648,
+      "sha256": "41744d9526ca02a57baa9cc5deceb421fc83cd7d7cf04650f87fbd3712589ee5",
+      "git_blob": "ad8339407e07853ba986431d6d3473ea8ad3903e",
+      "provenance": "exact_upstream",
+      "upstream_blob": "ad8339407e07853ba986431d6d3473ea8ad3903e"
+    },
+    {
+      "path": "ichor/assets/blockbench/textures/awakened_ichorcloth_armor_full.png",
+      "bytes": 765257,
+      "sha256": "cef7c192312caf92e4efc5eaee548700b9b73a9fe111d6f281e1352e25876996",
+      "git_blob": "c9d230766220a42302a596b259366587a9ea2510",
+      "provenance": "exact_upstream",
+      "upstream_blob": "c9d230766220a42302a596b259366587a9ea2510"
+    },
+    {
+      "path": "ichor/assets/blockbench/textures/ichorcloth_armor_full.png",
+      "bytes": 382487,
+      "sha256": "87749438f5c5eea1664c0bf1b8db871a6f829eb8a54bb448c45a9eb62e1692fd",
+      "git_blob": "9ed9697149f0d9f76e1186d13f76c08842dc40a6",
+      "provenance": "exact_upstream",
+      "upstream_blob": "9ed9697149f0d9f76e1186d13f76c08842dc40a6"
+    },
+    {
+      "path": "ichor/assets/manifest.json",
+      "bytes": 2415,
+      "sha256": "744212f14c9e001246f8ae915a246061fa08874ddf8b6363ab15172665363a9c",
+      "git_blob": "1d9eb415343be522145df8c6606efdc06bc9e8a7",
+      "provenance": "exact_upstream",
+      "upstream_blob": "1d9eb415343be522145df8c6606efdc06bc9e8a7"
+    },
+    {
+      "path": "ichor/config/visual-profiles.proposed.json",
+      "bytes": 630,
+      "sha256": "8a25a71c5a13a81be7b12991724154bd1abf6baaa87afe2b3a6048f2dfb72145",
+      "git_blob": "0549b887f635f755e63278e1c63aaadd3fb467fa",
+      "provenance": "exact_upstream",
+      "upstream_blob": "0549b887f635f755e63278e1c63aaadd3fb467fa"
+    },
+    {
+      "path": "ichor/docs/ARCHITECTURE.md",
+      "bytes": 7662,
+      "sha256": "aed3d891fcbba4210fbfc0ba654868a7e66767f1b9641181d939f47cfe8d5c57",
+      "git_blob": "a685997cbede257c490f47ff29e8a94956e48f4c",
+      "provenance": "exact_upstream",
+      "upstream_blob": "a685997cbede257c490f47ff29e8a94956e48f4c"
+    },
+    {
+      "path": "ichor/docs/KINETIC-RESONANCE-RFC.md",
+      "bytes": 11532,
+      "sha256": "4e0f09ea0612d34adc7ad75eb4bb0c8d265fae6ed58a94edf25dc58484cfe220",
+      "git_blob": "129925576f17a97ff233ba8dca7b1930e7fa801f",
+      "provenance": "exact_upstream",
+      "upstream_blob": "129925576f17a97ff233ba8dca7b1930e7fa801f"
+    },
+    {
+      "path": "ichor/docs/METHODOLOGY.md",
+      "bytes": 4038,
+      "sha256": "e033e7dccd2f309a4de7ca572c50b1212eaff317647a05a97f75fcd0d7ffa788",
+      "git_blob": "d13e030411ab30de29869b3d7848dc4c889c16ae",
+      "provenance": "exact_upstream",
+      "upstream_blob": "d13e030411ab30de29869b3d7848dc4c889c16ae"
+    },
+    {
+      "path": "ichor/docs/REACTIVE-ICHOR.md",
+      "bytes": 6389,
+      "sha256": "2dbf735016c4afd22ad877a62d64062e09775a79453b5a280c6e10ae39f0e4d0",
+      "git_blob": "4c02989210364bea08e018cd0843042d55fb158a",
+      "provenance": "exact_upstream",
+      "upstream_blob": "4c02989210364bea08e018cd0843042d55fb158a"
+    },
+    {
+      "path": "ichor/kinetic/AGENTS.md",
+      "bytes": 4242,
+      "sha256": "8309ae3edcf00a414365a279fb33f6030724ebb9603eee2e1cf8efbde896afb4",
+      "git_blob": "29606c521886f1ba83ed62d82135f48173e66bea",
+      "provenance": "suite_adapted",
+      "upstream_blob": "88f1c1c576732dd9ef26bdfd5bb168a0071b2489"
+    },
+    {
+      "path": "ichor/kinetic/HERDR_START.md",
+      "bytes": 4878,
+      "sha256": "c4cd20de2dff7c0778faf8d76e4e403dcea4555444f05ba3cb28c9738e6c1acd",
+      "git_blob": "3f2ccb81f534dd1e583a1218f6ce9cb603587fc6",
+      "provenance": "suite_adapted",
+      "upstream_blob": "b308bb9db79161811e40cb5d1896bb5ec9b50966"
+    },
+    {
+      "path": "ichor/kinetic/README.md",
+      "bytes": 3850,
+      "sha256": "7af2762f09d1182c66a20c3dc285d88b7ce17d8ee8c2d715bfdb7a983467a4f1",
+      "git_blob": "bca8ff6aad18d71355c2b39f3ba0dc190eba3104",
+      "provenance": "exact_upstream",
+      "upstream_blob": "bca8ff6aad18d71355c2b39f3ba0dc190eba3104"
+    },
+    {
+      "path": "ichor/kinetic/config/kinetic-profile.proposed.json",
+      "bytes": 1146,
+      "sha256": "2bb49c4d64bac014b70b63dfc7df20b7797c9928231d737fcffb77a7f9294934",
+      "git_blob": "05fe0829392e1ff1e575fc25b79cc8dba3258089",
+      "provenance": "exact_upstream",
+      "upstream_blob": "05fe0829392e1ff1e575fc25b79cc8dba3258089"
+    },
+    {
+      "path": "ichor/kinetic/docs/ACCEPTANCE.md",
+      "bytes": 5182,
+      "sha256": "6d48f090da343b0566c790a0a20bdc9ba1008d294bb3e5f4ea0827274aa55d73",
+      "git_blob": "e4378930e50c673e1cad7027e9c8576bfcc304a6",
+      "provenance": "exact_upstream",
+      "upstream_blob": "e4378930e50c673e1cad7027e9c8576bfcc304a6"
+    },
+    {
+      "path": "ichor/kinetic/docs/ARCHITECTURE.md",
+      "bytes": 12062,
+      "sha256": "e4ce3fc18fdfc3efe42355a7b127b7252f844db2581b767d4b705d36c5f2ce4b",
+      "git_blob": "829d65659020dc79c18b6639a2cfb2e2929e2c88",
+      "provenance": "exact_upstream",
+      "upstream_blob": "829d65659020dc79c18b6639a2cfb2e2929e2c88"
+    },
+    {
+      "path": "ichor/kinetic/docs/ASSET-PIPELINE.md",
+      "bytes": 4200,
+      "sha256": "cf3a01c572daf4ea891b34c0ab99e33005aaf7106ff8b9efbd225db7517a6182",
+      "git_blob": "0e318a8a73a610ab32cd6e41891dff179494664a",
+      "provenance": "exact_upstream",
+      "upstream_blob": "0e318a8a73a610ab32cd6e41891dff179494664a"
+    },
+    {
+      "path": "ichor/kinetic/docs/BALANCE.md",
+      "bytes": 5011,
+      "sha256": "9d105210ffc8b5e186d69dba7ee993d393961fd32c45fc09e9bba84da294274c",
+      "git_blob": "21834b5b5eb20dd82e8e11ee89f443bbcb35b7df",
+      "provenance": "exact_upstream",
+      "upstream_blob": "21834b5b5eb20dd82e8e11ee89f443bbcb35b7df"
+    },
+    {
+      "path": "ichor/kinetic/docs/CONVERGENCE-CONTRACT.md",
+      "bytes": 4103,
+      "sha256": "6189365c2346bfcdf7b6d02a67a8e1bec414641133185db55a73476f1c09996e",
+      "git_blob": "e975908ff8c409c6df52753d35a477c7f57585db",
+      "provenance": "exact_upstream",
+      "upstream_blob": "e975908ff8c409c6df52753d35a477c7f57585db"
+    },
+    {
+      "path": "ichor/kinetic/docs/DECISIONS.md",
+      "bytes": 4184,
+      "sha256": "9d85168ab0b11a621b4d58ae1fefcf1727f88ca525475269d8fbbc51bcc18322",
+      "git_blob": "77996925b27ebf992f5af4663756953df387bad9",
+      "provenance": "exact_upstream",
+      "upstream_blob": "77996925b27ebf992f5af4663756953df387bad9"
+    },
+    {
+      "path": "ichor/kinetic/docs/DESIGN.md",
+      "bytes": 7566,
+      "sha256": "5c266a2fc8a1c46419b8b11ceaa25c45566ecab09fc9249df127fb0e2bfcc9da",
+      "git_blob": "50bfd8a5f584e5d257f00096fb0335736a55ca4e",
+      "provenance": "exact_upstream",
+      "upstream_blob": "50bfd8a5f584e5d257f00096fb0335736a55ca4e"
+    },
+    {
+      "path": "ichor/kinetic/docs/VFX.md",
+      "bytes": 8851,
+      "sha256": "5251f79accca2cceee5f32978b556ab0f8e3aea76d2654e8e39d1829c3f76908",
+      "git_blob": "bbc710b09e12db80d612e7c8b348da053aaf7640",
+      "provenance": "exact_upstream",
+      "upstream_blob": "bbc710b09e12db80d612e7c8b348da053aaf7640"
+    },
+    {
+      "path": "ichor/kinetic/prompts/GOOGLE_FLOW.md",
+      "bytes": 3706,
+      "sha256": "0395e2d7c3226db4f13c66d37f285ef8ce3d546b505db4c4d5c9935f5af38485",
+      "git_blob": "79678ec84a6aaa4a325857f15841fedd812cf567",
+      "provenance": "exact_upstream",
+      "upstream_blob": "79678ec84a6aaa4a325857f15841fedd812cf567"
+    },
+    {
+      "path": "ichor/kinetic/prompts/NANO_BANANA_3.md",
+      "bytes": 6861,
+      "sha256": "9c98a16da39024a4e32ebcb0d5ba2754edd67fd27cadccf971877694e6b2e1e2",
+      "git_blob": "9071d889554237f90726d2db2c72654977447c99",
+      "provenance": "exact_upstream",
+      "upstream_blob": "9071d889554237f90726d2db2c72654977447c99"
+    },
+    {
+      "path": "ichor/kinetic/prototype/README.md",
+      "bytes": 1259,
+      "sha256": "3544a633946631bf2bcd67cbc3e93e0f59f59c8baa1c57886eb193b794db11a4",
+      "git_blob": "6f293a9459880e4b5becc50a95b093e0ed4a771a",
+      "provenance": "exact_upstream",
+      "upstream_blob": "6f293a9459880e4b5becc50a95b093e0ed4a771a"
+    },
+    {
+      "path": "ichor/kinetic/prototype/model.py",
+      "bytes": 8981,
+      "sha256": "2e13d7bfb2521ed50d37224c3e061fa7a830242921215f93c9340305725561b1",
+      "git_blob": "09fa22c8caf1e87bc1023436414e2d525c25301c",
+      "provenance": "exact_upstream",
+      "upstream_blob": "09fa22c8caf1e87bc1023436414e2d525c25301c"
+    },
+    {
+      "path": "ichor/kinetic/references/INDEX.md",
+      "bytes": 1903,
+      "sha256": "3f29fe42411393824f16d6727af32c30ed9c321f9ecf3cfb1fd71473bec67e2c",
+      "git_blob": "45ffd059a55c80928b96144a3d84c6d7b9e20f97",
+      "provenance": "exact_upstream",
+      "upstream_blob": "45ffd059a55c80928b96144a3d84c6d7b9e20f97"
+    },
+    {
+      "path": "ichor/kinetic/tasks/ROADMAP.md",
+      "bytes": 2885,
+      "sha256": "eacdd1205831fe32f9dd4267cf64952afdf37b014fb6522aec9cc64009962f91",
+      "git_blob": "9adf6b2337de1f6cf30efc6b2542749b4d8013ee",
+      "provenance": "exact_upstream",
+      "upstream_blob": "9adf6b2337de1f6cf30efc6b2542749b4d8013ee"
+    },
+    {
+      "path": "ichor/kinetic/tasks/WORKER-PACKETS.md",
+      "bytes": 2540,
+      "sha256": "3382626068b8842d9015f896922c97e810adbe5a64e469c238f1d3cac4e0308c",
+      "git_blob": "1c6a182e7c7022de3ea02af67405c729ea537c0d",
+      "provenance": "exact_upstream",
+      "upstream_blob": "1c6a182e7c7022de3ea02af67405c729ea537c0d"
+    },
+    {
+      "path": "ichor/kinetic/tests/test_reference_model.py",
+      "bytes": 6592,
+      "sha256": "b01208e0520aa5344d4ebc539b70ed4ffea6293311d4d301b0d4dd357c1e20bc",
+      "git_blob": "28672cd7cf4a67ff88020af80008dd8b5f96328a",
+      "provenance": "exact_upstream",
+      "upstream_blob": "28672cd7cf4a67ff88020af80008dd8b5f96328a"
+    },
+    {
+      "path": "ichor/kinetic/work/STATUS.md",
+      "bytes": 1041,
+      "sha256": "278be7cfe532781c07fa2d16173ec4721fa05b7f80c756accc5464c68a50a99c",
+      "git_blob": "54ed1f38f67c3111ad1ca848878672e4de08c4ac",
+      "provenance": "exact_upstream",
+      "upstream_blob": "54ed1f38f67c3111ad1ca848878672e4de08c4ac"
+    },
+    {
+      "path": "ichor/kinetic/work/VALIDATION.md",
+      "bytes": 1629,
+      "sha256": "69f7326f594993dbdf572be92f55727105176b8bd55aec2c13d130d39e0ca07e",
+      "git_blob": "17d1af7e2dfd3212248c5f35f69d7c55327321f6",
+      "provenance": "exact_upstream",
+      "upstream_blob": "17d1af7e2dfd3212248c5f35f69d7c55327321f6"
+    },
+    {
+      "path": "ichor/references/INDEX.md",
+      "bytes": 11644,
+      "sha256": "886625a06c3d8a0dac0a9fa0e0c3b27e067823eee616ad5f856d85446bf14ceb",
+      "git_blob": "0c83ee6cf0cc57fd256d0ece3028c595b43986d9",
+      "provenance": "exact_upstream",
+      "upstream_blob": "0c83ee6cf0cc57fd256d0ece3028c595b43986d9"
+    },
+    {
+      "path": "ichor/references/blockbench/Снимок экрана 2026-12-23 в 02.37.41.webp",
+      "bytes": 125270,
+      "sha256": "e13f4ee01c525be5ba8d4cab4881cfaecc615a8e339a8cb125ea30203d2ca416",
+      "git_blob": "92bb9d0717e8320d1b3595c90e39c71cfe7b5e43",
+      "provenance": "exact_upstream",
+      "upstream_blob": "92bb9d0717e8320d1b3595c90e39c71cfe7b5e43"
+    },
+    {
+      "path": "ichor/references/blockbench/Снимок экрана 2026-12-23 в 02.37.54.webp",
+      "bytes": 135794,
+      "sha256": "4418322607d3ac87494e4a37752ff1b275bd6db1b7a58a1d1211f4c6c1f175d9",
+      "git_blob": "1bf9b8c154f65fa6b9b6f0bcfccbe113d3575eb8",
+      "provenance": "exact_upstream",
+      "upstream_blob": "1bf9b8c154f65fa6b9b6f0bcfccbe113d3575eb8"
+    },
+    {
+      "path": "ichor/references/blockbench/Снимок экрана 2026-12-23 в 02.38.02.webp",
+      "bytes": 137266,
+      "sha256": "2f247b4a34230fd00ba809b1f10b8dc51f3572890947fa93828dca58f1a9bb01",
+      "git_blob": "4b49d9ba64d337a48e2f789f0767fbf03ed6279a",
+      "provenance": "exact_upstream",
+      "upstream_blob": "4b49d9ba64d337a48e2f789f0767fbf03ed6279a"
+    },
+    {
+      "path": "ichor/references/blockbench/Снимок экрана 2026-12-23 в 02.38.09.webp",
+      "bytes": 48626,
+      "sha256": "7cb11747d44b8026c9698090faa2ad1b6267450ce9d47dccb81bd9b900c606c6",
+      "git_blob": "426a856b1a3cf82737d5367d70ac7abf7a3db4aa",
+      "provenance": "exact_upstream",
+      "upstream_blob": "426a856b1a3cf82737d5367d70ac7abf7a3db4aa"
+    },
+    {
+      "path": "ichor/references/concepts/Combining_armor_concept_references_8087e9a4 (1).webp",
+      "bytes": 169640,
+      "sha256": "fc41b64f7c4753bf45c8cf74473833a1774c6ab53495cf89f5dbf4e0c8cca8cd",
+      "git_blob": "4c74a78afa6dd1f84868c63ce9b5490bcac163e3",
+      "provenance": "exact_upstream",
+      "upstream_blob": "4c74a78afa6dd1f84868c63ce9b5490bcac163e3"
+    },
+    {
+      "path": "ichor/references/concepts/Create_Minecraft_armor_icon_sprites_98986607.webp",
+      "bytes": 188160,
+      "sha256": "dbc5243087486210a85d5222f5c448bde3f6a5c5d399254a0e5c92bbfdbb3a40",
+      "git_blob": "7cae2d2e6ba97dfdca7ed91248c91a434666f772",
+      "provenance": "exact_upstream",
+      "upstream_blob": "7cae2d2e6ba97dfdca7ed91248c91a434666f772"
+    },
+    {
+      "path": "ichor/references/concepts/Create_armored_character_turnaro…_c83e7677 (1).webp",
+      "bytes": 111258,
+      "sha256": "5c341f41d2aa84083d83acef85391c71c4d73958d5cbf82cd378c295b033f1e3",
+      "git_blob": "e6e1a4f7415ae460621ef5ccbd08b010287beb9e",
+      "provenance": "exact_upstream",
+      "upstream_blob": "e6e1a4f7415ae460621ef5ccbd08b010287beb9e"
+    },
+    {
+      "path": "ichor/references/concepts/Minecraft_armor_VFX_concept_sheet_4993011f.webp",
+      "bytes": 263584,
+      "sha256": "0ba0ca94116827eb90b2a58ff83d2a79df43eb059f3321522507745725ba179f",
+      "git_blob": "e7ad2a8ce7bd12a028611d4daf2594ca0a92cba5",
+      "provenance": "exact_upstream",
+      "upstream_blob": "e7ad2a8ce7bd12a028611d4daf2594ca0a92cba5"
+    },
+    {
+      "path": "ichor/references/concepts/Minecraft_armor_VFX_concept_sheet_f0f28977.webp",
+      "bytes": 249382,
+      "sha256": "6e7ba1e1180432b6181f9d90ddadd80795e0fa4d4fd82ec88119c029feb5d18d",
+      "git_blob": "14b6911a01b85579fa2b9c5b8ac5adc4ac85e4a7",
+      "provenance": "exact_upstream",
+      "upstream_blob": "14b6911a01b85579fa2b9c5b8ac5adc4ac85e4a7"
+    },
+    {
+      "path": "ichor/references/concepts/Refine_Ichor_Matrix_reference_sheet_653c2173 (1).webp",
+      "bytes": 241320,
+      "sha256": "98b71a121da75ca4d73a4df266bb2cc9a3e3612078f3901827f52dfd9b5d077f",
+      "git_blob": "1889fa4781209b944d78b311d6c092af90285a8b",
+      "provenance": "exact_upstream",
+      "upstream_blob": "1889fa4781209b944d78b311d6c092af90285a8b"
+    },
+    {
+      "path": "ichor/references/concepts/Refining_Minecraft_armor_design_…_727881e5 (1).webp",
+      "bytes": 150338,
+      "sha256": "e61575ab6b763b0c6f4155671d4fad12893190b597bb3504f9900a1a1e7bbbd5",
+      "git_blob": "9d1ca2bfbace151cd7aa02f6f10f063eb75fd7b8",
+      "provenance": "exact_upstream",
+      "upstream_blob": "9d1ca2bfbace151cd7aa02f6f10f063eb75fd7b8"
+    },
+    {
+      "path": "ichor/references/details/Снимок экрана 2026-12-23 в 02.12.45.webp",
+      "bytes": 45074,
+      "sha256": "18abf90a49a9add42fc7be10454ef55b3e7c7f38bb1f298f74d90666efad3d21",
+      "git_blob": "2febdc93410f3e5bbed88e0fb95ecb6272c78c5d",
+      "provenance": "exact_upstream",
+      "upstream_blob": "2febdc93410f3e5bbed88e0fb95ecb6272c78c5d"
+    },
+    {
+      "path": "ichor/references/details/Снимок экрана 2026-12-23 в 02.12.59.webp",
+      "bytes": 10116,
+      "sha256": "0fd3bcdbfe93455f0935ed242c725b3729c5dcb9bc6c2348ebb4b5c51effcb57",
+      "git_blob": "b83d015f928686e8357703309e648bd4a28cf220",
+      "provenance": "exact_upstream",
+      "upstream_blob": "b83d015f928686e8357703309e648bd4a28cf220"
+    },
+    {
+      "path": "ichor/references/ichor/alternatives/violet-ascension.webp",
+      "bytes": 163620,
+      "sha256": "d687a795bb8f96f81ebf75a4c1d1a9991e3c29ace9e78451685218f93f9e93c9",
+      "git_blob": "7d97bc382d93b10484d0b3d81857d9ef1b524737",
+      "provenance": "exact_upstream",
+      "upstream_blob": "7d97bc382d93b10484d0b3d81857d9ef1b524737"
+    },
+    {
+      "path": "ichor/references/ichor/primary/arcane-state-sequence.webp",
+      "bytes": 270268,
+      "sha256": "a946f6fa8068b8356dc6dcbbe96c90b95d07b5b4e1bd9d57207460898ffa8771",
+      "git_blob": "2a4f3c6715a8d41697b4f2d0c1f8c14c91f62385",
+      "provenance": "exact_upstream",
+      "upstream_blob": "2a4f3c6715a8d41697b4f2d0c1f8c14c91f62385"
+    },
+    {
+      "path": "ichor/references/kinetic/alternatives/discharge-training-target.webp",
+      "bytes": 245152,
+      "sha256": "17ff7d5836b9f63d65e8e448aba227bdbb368373ecda26d37bca7685d6750551",
+      "git_blob": "2731eabaec9205ae44cb4028c9559303f00e85f4",
+      "provenance": "exact_upstream",
+      "upstream_blob": "2731eabaec9205ae44cb4028c9559303f00e85f4"
+    },
+    {
+      "path": "ichor/references/kinetic/alternatives/discharge-zombie.webp",
+      "bytes": 244708,
+      "sha256": "919371bb1fd2b70b34d067975c0650183642187469a50025f51166609667646a",
+      "git_blob": "b3f9d32cfb737898959a7fe50fb467bc5bafc3e6",
+      "provenance": "exact_upstream",
+      "upstream_blob": "b3f9d32cfb737898959a7fe50fb467bc5bafc3e6"
+    },
+    {
+      "path": "ichor/references/kinetic/primary/armor-energy-states.webp",
+      "bytes": 282326,
+      "sha256": "54ef1952d45ff2b80b1dacf5211b9cb0a1b1f5311603e9da0aca5abcfc0402b2",
+      "git_blob": "7ba83bf9925cb8cd5782b6fedaa804cf3f374265",
+      "provenance": "exact_upstream",
+      "upstream_blob": "7ba83bf9925cb8cd5782b6fedaa804cf3f374265"
+    },
+    {
+      "path": "ichor/references/kinetic/primary/discharge-storyboard.webp",
+      "bytes": 259996,
+      "sha256": "7a772c63297401c2844062af45411b175d01773257212519e8ae83712dd3dfad",
+      "git_blob": "c1f6e5095399e283bb82a51537b813634637c5fd",
+      "provenance": "exact_upstream",
+      "upstream_blob": "c1f6e5095399e283bb82a51537b813634637c5fd"
+    },
+    {
+      "path": "ichor/references/kinetic/primary/vfx-engineering.webp",
+      "bytes": 208620,
+      "sha256": "905cc8eddff242823f1a978c7f11b53b4c3ce9679946785b62202a640fc5fb9b",
+      "git_blob": "33de919be50688898a94e46996160636ded27ec5",
+      "provenance": "exact_upstream",
+      "upstream_blob": "33de919be50688898a94e46996160636ded27ec5"
+    },
+    {
+      "path": "ichor/references/manifest.json",
+      "bytes": 10412,
+      "sha256": "cedea5f0bbb9a5df4a23ddeb2c1c996342edddb0708b70e295f2848cf31c05d4",
+      "git_blob": "779723a6c4ad4a623d09732882c0ecd6dd57c9f7",
+      "provenance": "exact_upstream",
+      "upstream_blob": "779723a6c4ad4a623d09732882c0ecd6dd57c9f7"
+    },
+    {
+      "path": "ichor/references/technical/kinetic-shell.svg",
+      "bytes": 4062,
+      "sha256": "9819a69adf164297f877de89d0e7b70ba73f0c68feb5add8c262f0c23c937f57",
+      "git_blob": "e104693459cf0189226902befb3f71a4f69f6195",
+      "provenance": "exact_upstream",
+      "upstream_blob": "e104693459cf0189226902befb3f71a4f69f6195"
+    },
+    {
+      "path": "ichor/tasks/001-reactive-ichor.md",
+      "bytes": 2012,
+      "sha256": "3a27d998ab32af73949f4d577a73fffd0d4163069a7d17875b08347bec30ec37",
+      "git_blob": "fdc5589317de14098c8ff72f394d7287686f3929",
+      "provenance": "exact_upstream",
+      "upstream_blob": "fdc5589317de14098c8ff72f394d7287686f3929"
+    },
+    {
+      "path": "ichor/work/IMPORT-VALIDATION.md",
+      "bytes": 2158,
+      "sha256": "eebeaeff60863874cac52f7adeceb7dc9bb730c8f6829a88bb5f7904de32e7e0",
+      "git_blob": "a773c8dd179d3028f9156b6bdb058af3aae44dfb",
+      "provenance": "exact_upstream",
+      "upstream_blob": "a773c8dd179d3028f9156b6bdb058af3aae44dfb"
+    },
+    {
+      "path": "ichor/work/STATUS.md",
+      "bytes": 1405,
+      "sha256": "f531265a9a594499e4f0ce244e1923d5a8cfee9ac6e0460dd8fe2f202ec9aa54",
+      "git_blob": "7b006d9cd5ffeefb763d05e882982d3019417799",
+      "provenance": "suite_adapted",
+      "upstream_blob": "c41550e6f19cb4d2119ab22ebbae1ef89529a13d"
+    },
+    {
+      "path": "pactbound/.agents/skills/ars-nouveau-restock/SKILL.md",
+      "bytes": 1668,
+      "sha256": "90ef18d2aea7a416d21e79154785918dabea50d772b10445b2c7acfbe886acee",
+      "git_blob": "c0e74c0757326c616272dc42b2d16ae579486b3d",
+      "provenance": "exact_upstream",
+      "upstream_blob": "c0e74c0757326c616272dc42b2d16ae579486b3d"
+    },
+    {
+      "path": "pactbound/AGENTS.md",
+      "bytes": 4743,
+      "sha256": "a3f02c6d610426fa0fe445738748bb2eef0a6e794e896e5a366f29a744572111",
+      "git_blob": "d0120ef3d0f898888a01aebd40a79fb06a7aba3c",
+      "provenance": "suite_adapted",
+      "upstream_blob": "a8ec09b297ee8afaec3af08fa187f7ab154e11d7"
+    },
+    {
+      "path": "pactbound/README.md",
+      "bytes": 2606,
+      "sha256": "42cf2c18fbfdd98347e9d5e8ffddc6ccdeb8b663b567c93b9b384601151263c5",
+      "git_blob": "3011b1027c58bf66869bd4b83c7169da48acbceb",
+      "provenance": "exact_upstream",
+      "upstream_blob": "3011b1027c58bf66869bd4b83c7169da48acbceb"
+    },
+    {
+      "path": "pactbound/docs/ACCEPTANCE.md",
+      "bytes": 2725,
+      "sha256": "12caa7e47ae2d63a831a91dd61f05d573cfce5aa6d1b6d4b64ba027c65502691",
+      "git_blob": "63aa6d86b5ae330d9fe7f6ae44be956b9b76b915",
+      "provenance": "exact_upstream",
+      "upstream_blob": "63aa6d86b5ae330d9fe7f6ae44be956b9b76b915"
+    },
+    {
+      "path": "pactbound/docs/BLOCKBENCH.md",
+      "bytes": 6205,
+      "sha256": "15bda8905fe2309fece39df0f3c40f18b6d6102571cd80c73abe8a80d11a71a3",
+      "git_blob": "fec4748dbf035650c2d5fffcc7703ae9763d000d",
+      "provenance": "exact_upstream",
+      "upstream_blob": "fec4748dbf035650c2d5fffcc7703ae9763d000d"
+    },
+    {
+      "path": "pactbound/docs/GLYPH_MAPPING.md",
+      "bytes": 2686,
+      "sha256": "60c37b0d9a846988e9e9f6ab3706ecf252eaed6f177795b366a8ddbf0b5b200a",
+      "git_blob": "2ca75229584d08f188cd19aa761510e14518891c",
+      "provenance": "exact_upstream",
+      "upstream_blob": "2ca75229584d08f188cd19aa761510e14518891c"
+    },
+    {
+      "path": "pactbound/docs/METHODOLOGY.md",
+      "bytes": 6439,
+      "sha256": "42089ba059f3d460de66e4226e321322f995887b495f27a711d0e9a851b5b634",
+      "git_blob": "3dace8281f83254436fe4e8b1ea2d5835b1a25ea",
+      "provenance": "exact_upstream",
+      "upstream_blob": "3dace8281f83254436fe4e8b1ea2d5835b1a25ea"
+    },
+    {
+      "path": "pactbound/docs/SCOPE.md",
+      "bytes": 4498,
+      "sha256": "4f1de7e46c6f8ed770cd2ab2661401c08e4ed20e9ae705b1e57b5d90d22090b1",
+      "git_blob": "c765be41a79b36387501aba3eec2a5e099072860",
+      "provenance": "exact_upstream",
+      "upstream_blob": "c765be41a79b36387501aba3eec2a5e099072860"
+    },
+    {
+      "path": "pactbound/prompts/START.md",
+      "bytes": 3168,
+      "sha256": "295dcebcd912772fb8709ceaf8b983c4155b8be2e77161f1d0fcfc91fbb7c2c0",
+      "git_blob": "87b88b812684ebc1e7e41fd25d8f17e1403834fa",
+      "provenance": "suite_adapted",
+      "upstream_blob": "971a818dcc5495156f7214dca9987c393be28c6e"
+    },
+    {
+      "path": "pactbound/references/INDEX.md",
+      "bytes": 1525,
+      "sha256": "bbf46bf36c326db59f69305c4a3ab03c9d69c8d11f5319b319e33231d45f9887",
+      "git_blob": "2460b71cf4e209d0b7e11419e04d781f5a997ead",
+      "provenance": "exact_upstream",
+      "upstream_blob": "2460b71cf4e209d0b7e11419e04d781f5a997ead"
+    },
+    {
+      "path": "pactbound/references/approved/01-grimoire-progression.png",
+      "bytes": 1924419,
+      "sha256": "f4096c3e98ac8c821bc7099e061aea08616053137b84a7c8ddcf4e56faea1829",
+      "git_blob": "cdb45bf179ba26baabc258ac591723ab3fc991e2",
+      "provenance": "exact_upstream",
+      "upstream_blob": "cdb45bf179ba26baabc258ac591723ab3fc991e2"
+    },
+    {
+      "path": "pactbound/references/approved/02-glyph-forms.png",
+      "bytes": 1229367,
+      "sha256": "ebf8fee9e0a394058d508129792ad7728661bf1cb855247722d9f3458e2b47a3",
+      "git_blob": "11d803b9c9f4aa7adf57ba18c24d04a2df53070a",
+      "provenance": "exact_upstream",
+      "upstream_blob": "11d803b9c9f4aa7adf57ba18c24d04a2df53070a"
+    },
+    {
+      "path": "pactbound/references/approved/03-glyph-effects.png",
+      "bytes": 1391877,
+      "sha256": "c899c9ac43e6ca583b098070a6b68afe6c0fb9bb34459361f724fae0b38a98f4",
+      "git_blob": "6dfe326a74625214f636f737e9745ae96dae9419",
+      "provenance": "exact_upstream",
+      "upstream_blob": "6dfe326a74625214f636f737e9745ae96dae9419"
+    },
+    {
+      "path": "pactbound/references/approved/04-glyph-augments.png",
+      "bytes": 1429205,
+      "sha256": "10859266bae45d1da3be1b796ea45b19607760beb8d4124795c2459a847c40fa",
+      "git_blob": "ac6989a927a5fbd98ab1aeed5387b76e2d6efa11",
+      "provenance": "exact_upstream",
+      "upstream_blob": "ac6989a927a5fbd98ab1aeed5387b76e2d6efa11"
+    },
+    {
+      "path": "pactbound/references/approved/05-radial-selector.png",
+      "bytes": 1990053,
+      "sha256": "bec45b87a51bd4840bf679238fcb2a439ce5c4344b7c15c39ce4eb1f0e9b4ae8",
+      "git_blob": "98bbeae3673d76320a1ae5061b46aea2df461bc4",
+      "provenance": "exact_upstream",
+      "upstream_blob": "98bbeae3673d76320a1ae5061b46aea2df461bc4"
+    },
+    {
+      "path": "pactbound/references/approved/06-spell-editor.png",
+      "bytes": 2116196,
+      "sha256": "66bd2447ec636a756909bdaa1051a215458c671c98f81924baaeb8d52c58f35f",
+      "git_blob": "0976c12abb847901f5fa3565329d0eb3b672f342",
+      "provenance": "exact_upstream",
+      "upstream_blob": "0976c12abb847901f5fa3565329d0eb3b672f342"
+    },
+    {
+      "path": "pactbound/references/approved/07-mana-hud.png",
+      "bytes": 1903939,
+      "sha256": "60aed71f201ec44cb744907bdae4cd75abec5f792bd9f61dd66460f36ed982ea",
+      "git_blob": "86e25c188f236582260dd4360c52ed56d6f4341a",
+      "provenance": "exact_upstream",
+      "upstream_blob": "86e25c188f236582260dd4360c52ed56d6f4341a"
+    },
+    {
+      "path": "pactbound/references/manifest.json",
+      "bytes": 3203,
+      "sha256": "85796ed851aea28e5c55f8e5aa5d0ec6d679de59bc03421eee8cb490b49b02de",
+      "git_blob": "5e4404fa11d8b0a4ad1d1a0055e16c140674d23a",
+      "provenance": "exact_upstream",
+      "upstream_blob": "5e4404fa11d8b0a4ad1d1a0055e16c140674d23a"
+    },
+    {
+      "path": "pactbound/work/STATUS.md",
+      "bytes": 893,
+      "sha256": "01d6ffd4f2b39ab00542b77c51e735d62b82f9001eb8280c0fb3d33f9374719d",
+      "git_blob": "3cea7627478fc5bc4b6ef6e4518a5e88e35cbc3f",
+      "provenance": "exact_upstream",
+      "upstream_blob": "3cea7627478fc5bc4b6ef6e4518a5e88e35cbc3f"
+    },
+    {
+      "path": "sanguine-phase2/.agents/skills/sanguine-phase2/SKILL.md",
+      "bytes": 508,
+      "sha256": "c0161a14e64b90f3df4696be3259d3b06d53fe9beaaf1983e04b6a989277b64d",
+      "git_blob": "2d8edd109590d606871c119082726a2b2b789353",
+      "provenance": "suite_new"
+    },
+    {
+      "path": "sanguine-phase2/AGENTS.md",
+      "bytes": 723,
+      "sha256": "64a67b70403a2d3e8c23aef30dbbe12da5ce1f1c3fce036f4d32e5e87ac85391",
+      "git_blob": "f160f3221529c95d1103cdc8e1c7ebf0ace67cb3",
+      "provenance": "suite_adapted",
+      "upstream_blob": "7665c9e9a85a1b8f23f303146e5462d58f708050"
+    },
+    {
+      "path": "sanguine-phase2/README.md",
+      "bytes": 799,
+      "sha256": "71c7d6a37171d8a176abab0f2fbc96f51f586f6f1bb072d1505427fd43daddf2",
+      "git_blob": "8f18d154daad780f1350491876604a9f2dca11eb",
+      "provenance": "suite_adapted",
+      "upstream_blob": "676b601bdae81c19d926fe5bfcc59ebadae3f14e"
+    },
+    {
+      "path": "sanguine-phase2/START.md",
+      "bytes": 638,
+      "sha256": "68e9df746658e51cd240d0df7867abcbc9996231b0d65fd22e9d4fa3a8e3ebc0",
+      "git_blob": "486331890ec9a932b7e30c2f3775404b3778e9bf",
+      "provenance": "suite_new"
+    },
+    {
+      "path": "sanguine-phase2/docs/ARCHITECTURE.md",
+      "bytes": 16046,
+      "sha256": "500341c430b9ed087d262ed3c2f3d4abbf3b302b4bf2adfe3e56b7d64d2389db",
+      "git_blob": "3d1c05eac74f59ed7fbcb730478d45c2df31732c",
+      "provenance": "exact_upstream",
+      "upstream_blob": "3d1c05eac74f59ed7fbcb730478d45c2df31732c"
+    },
+    {
+      "path": "sanguine-phase2/docs/DECISIONS.md",
+      "bytes": 12744,
+      "sha256": "32296f87867e79692e71b863155396c51c56cc91b94fcf7c24ebbefab0adc9fd",
+      "git_blob": "07d6f8b4ffa05557e3b8b94530770c1cf0ee5caf",
+      "provenance": "exact_upstream",
+      "upstream_blob": "07d6f8b4ffa05557e3b8b94530770c1cf0ee5caf"
+    },
+    {
+      "path": "sanguine-phase2/docs/GAMEPLAY.md",
+      "bytes": 15672,
+      "sha256": "c27c6f9ac7d125d421930668a6529b0754b2a749db12232031d92651f1282709",
+      "git_blob": "344734949d751f1bef710b32b0151448cbda2e0e",
+      "provenance": "exact_upstream",
+      "upstream_blob": "344734949d751f1bef710b32b0151448cbda2e0e"
+    },
+    {
+      "path": "sanguine-phase2/docs/PHASE_2_ABILITY_SELECTOR.md",
+      "bytes": 30065,
+      "sha256": "fbf51380350535d527637a45fc0cb27640b72f7f1576cbc320f6c92e50be5958",
+      "git_blob": "28eaef4393ec6b40f20bdfd5d59851b3419ae718",
+      "provenance": "exact_upstream",
+      "upstream_blob": "28eaef4393ec6b40f20bdfd5d59851b3419ae718"
+    },
+    {
+      "path": "sanguine-phase2/docs/VALIDATION.md",
+      "bytes": 9357,
+      "sha256": "90dbe1f6af6bd723d87964ef4fcff553ab505b2d2fe5f5ade98e18323c013078",
+      "git_blob": "b45f8f27b9cf0759b9a20b8098fd5896b760f0c8",
+      "provenance": "exact_upstream",
+      "upstream_blob": "b45f8f27b9cf0759b9a20b8098fd5896b760f0c8"
+    },
+    {
+      "path": "sanguine-phase2/references/phase-2/README.md",
+      "bytes": 1201,
+      "sha256": "3e30296e74e238f9e9ad67308b7fd4ea6885af26355af77d206290fdfe7dc5cc",
+      "git_blob": "ee1145e06e8f5907778d021b8f21aa302036b8af",
+      "provenance": "exact_upstream",
+      "upstream_blob": "ee1145e06e8f5907778d021b8f21aa302036b8af"
+    },
+    {
+      "path": "sanguine-phase2/references/phase-2/selector-horizontal.webp",
+      "bytes": 177108,
+      "sha256": "7165a86cfd619980c3fdb29afa2bf0f037e487ba59f8dadafbc2d600e70278ee",
+      "git_blob": "089b181609333febd8b23e1c9d624fded31ccf6c",
+      "provenance": "exact_upstream",
+      "upstream_blob": "089b181609333febd8b23e1c9d624fded31ccf6c"
+    },
+    {
+      "path": "sanguine-phase2/references/phase-2/selector-radial.webp",
+      "bytes": 203416,
+      "sha256": "6df50d13abdb07a54b9f0453cdd3fee5d73fea716eaab2f4f50fb227161e8e62",
+      "git_blob": "f00cf11514fbae25bb7bbf80eca7dd7073e747cd",
+      "provenance": "exact_upstream",
+      "upstream_blob": "f00cf11514fbae25bb7bbf80eca7dd7073e747cd"
+    },
+    {
+      "path": "scripts/import_studio_ichor_assets.py",
+      "bytes": 2901,
+      "sha256": "8ff897ebde774f0611deb3c52facc5f03aa30b9e87aa94c0246911d2415855b5",
+      "git_blob": "9b4525c8c861b3e98ff2686177d7386b490cdee1",
+      "provenance": "suite_new"
+    },
+    {
+      "path": "shared/BALANCE_CANDIDATES.md",
+      "bytes": 2423,
+      "sha256": "d0ad59e68c521903a840e5b8e4df466dcfa2b3fe080807eef4216609a5f88282",
+      "git_blob": "ad7cb0274b99f682189e66fd92dfc9ab7041d12e",
+      "provenance": "suite_new"
+    },
+    {
+      "path": "shared/CONTRACTS.md",
+      "bytes": 1768,
+      "sha256": "05e50f190d07c0c24cb29828da2ebe187aad8daa4de779b66317cb18422ca177",
+      "git_blob": "1c48add51e29641689d7bfd31e88857784241c16",
+      "provenance": "suite_new"
+    }
+  ]
+}

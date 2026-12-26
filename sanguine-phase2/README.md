@@ -1,0 +1,3 @@
+# A — Sanguine Ascension Phase 2
+Вторая фаза (Ability Selector & Blood HUD), **не** новый старт Phase 1. Авторитетная спецификация [Phase 2](docs/PHASE_2_ABILITY_SELECTOR.md); оба [утверждённых референса](references/phase-2/README.md). [AGENTS](AGENTS.md), [START](START.md).
+Снимки docs/ARCHITECTURE.md, GAMEPLAY.md, DECISIONS.md, VALIDATION.md — только контекст зависимости Phase 1 от источника design/phase-2-ability-selector. Не запускать их планы. Полный исторический Phase 1 пакет/рефы не дублируются: [source branch](https://github.com/n011x/theugry-sanguine-ascension/tree/48b008a0023429d89d4a0f5efb4e3da1affb1506). 

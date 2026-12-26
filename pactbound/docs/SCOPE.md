@@ -1,0 +1,14 @@
+# Phase 1 — утверждённая визуальная спецификация
+
+## Неприкосновенные функции
+Сохраняются реальные Ars Nouveau spells, уровни, глифы/tiers/unlocks, стоимость, сохранение заклинаний, доступность, правила выбора, локализация и механика создания. Подтвердить по точному installed runtime. Не вводить новый глиф, баф, cooldown, реагент, счётчик complexity, Utility как отдельный тип, fake MP/статусы или locked slots, если их не было. Пакт и способ получения книги — отдельная Phase 2.
+
+## Арт-решения (approved 27.12.2026)
+- 01: прогрессия Novice → Mage → Archmage. Материалы: тёмная кожа, графит, потемневшее серебро, пурпурные каналы/ядро. Развивать реальную геометрию in Blockbench, не строить из сплющенного рендера. 1024×1024 master для каждой книги; native output по фактическому формату/ограничениям. Уровень I сдержанный, II усиленная окантовка/руны, III рельефное ядро.
+- 02–04: три визуальных категории. Forms — круг; Effects — ромб; Augments — шестиугольник. 34 согласованных концепта; полный registry всех enabled base+installed add-on glyphs обязателен. Один и тот же glyph registry ID — один production sprite во всех контекстах. Никаких выдуманных типов. Баланс нормального и миниатюрного чтения.
+- 05: Eldritch Monolith, ровно 10 реальных слотов сохранённых заклинаний, не список глифов. Имена/значки берутся из текущих слотов/доказанного механизма native spell icon. Концептуальные Fire Bolt, Mining, Heal, Leap, Light, Dispel, Blink — примеры пользовательских имён, не новые глифы. Пустой слот остаётся пустым. Выбранный контрастно подсвечен. Preserve actual keybind, mouse direction, selection/close/cancel, disabled states only if real.
+- 06: редактор — реальные категории Forms/Effects/Augments, поиск, имя, formula with 10 cells (первый Form, затем effect/augments per runtime), 10 native bookmarks, Create/Clear и доступные родные разделы только если подтверждены. Реальный mana cost динамичен. Layout адаптировать под exact native functionality; скрин — визуальная композиция, не контракт API. Scribe’s Table и unlock отдельно; не придумывать новый crafting. Использовать последние синхронизированные glyph icons.
+- 07: mana gauge in bottom-left. Прямые стороны идут вдоль левого и нижнего краёв, 90° угол совпадает с нижним левым углом; дуга выпуклостью внутрь экрана. Положение с учётом GUI scale/safe area и согласованных HUD offsets; native values and visibility, empty/partial/full and animation. Выбранное сохранённое заклинание отображается над индикатором; glyph icon не подменять другими. Fire Bolt одинаков в селекторе и HUD. Никаких выдуманных cooldown/status counters. HUD остаётся компактным, native vanilla components и прочие моды неизменны.
+
+## Границы
+Не менять 9-slot vanilla hotbar, hearts, armor, hunger, XP, air, FOV, crosshair, global UI, network, data/save/world. Не встраивать особенности других магических школ, не пересобирать отдельные направления Ichor/Sanguine/Kinetic. Предусмотреть resource rollback.

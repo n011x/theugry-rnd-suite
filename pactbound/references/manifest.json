@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "references": [
+    {
+      "path": "references/approved/01-grimoire-progression.png",
+      "sha256": "f4096c3e98ac8c821bc7099e061aea08616053137b84a7c8ddcf4e56faea1829",
+      "bytes": 1924419,
+      "width": 1672,
+      "height": 941,
+      "status": "owner-approved concept",
+      "approved_on": "2026-12-27",
+      "source": "Original THEUGRY concept generated and reviewed in project conversation; latest accepted revision",
+      "production_asset": false
+    },
+    {
+      "path": "references/approved/02-glyph-forms.png",
+      "sha256": "ebf8fee9e0a394058d508129792ad7728661bf1cb855247722d9f3458e2b47a3",
+      "bytes": 1229367,
+      "width": 1672,
+      "height": 941,
+      "status": "owner-approved concept",
+      "approved_on": "2026-12-27",
+      "source": "Original THEUGRY concept generated and reviewed in project conversation; latest accepted revision",
+      "production_asset": false
+    },
+    {
+      "path": "references/approved/03-glyph-effects.png",
+      "sha256": "c899c9ac43e6ca583b098070a6b68afe6c0fb9bb34459361f724fae0b38a98f4",
+      "bytes": 1391877,
+      "width": 1672,
+      "height": 941,
+      "status": "owner-approved concept",
+      "approved_on": "2026-12-27",
+      "source": "Original THEUGRY concept generated and reviewed in project conversation; latest accepted revision",
+      "production_asset": false
+    },
+    {
+      "path": "references/approved/04-glyph-augments.png",
+      "sha256": "10859266bae45d1da3be1b796ea45b19607760beb8d4124795c2459a847c40fa",
+      "bytes": 1429205,
+      "width": 1672,
+      "height": 941,
+      "status": "owner-approved concept",
+      "approved_on": "2026-12-27",
+      "source": "Original THEUGRY concept generated and reviewed in project conversation; latest accepted revision",
+      "production_asset": false
+    },
+    {
+      "path": "references/approved/05-radial-selector.png",
+      "sha256": "bec45b87a51bd4840bf679238fcb2a439ce5c4344b7c15c39ce4eb1f0e9b4ae8",
+      "bytes": 1990053,
+      "width": 1672,
+      "height": 941,
+      "status": "owner-approved concept",
+      "approved_on": "2026-12-27",
+      "source": "Original THEUGRY concept generated and reviewed in project conversation; latest accepted revision",
+      "production_asset": false
+    },
+    {
+      "path": "references/approved/06-spell-editor.png",
+      "sha256": "66bd2447ec636a756909bdaa1051a215458c671c98f81924baaeb8d52c58f35f",
+      "bytes": 2116196,
+      "width": 1672,
+      "height": 941,
+      "status": "owner-approved concept",
+      "approved_on": "2026-12-27",
+      "source": "Original THEUGRY concept generated and reviewed in project conversation; latest accepted revision",
+      "production_asset": false
+    },
+    {
+      "path": "references/approved/07-mana-hud.png",
+      "sha256": "60aed71f201ec44cb744907bdae4cd75abec5f792bd9f61dd66460f36ed982ea",
+      "bytes": 1903939,
+      "width": 1672,
+      "height": 941,
+      "status": "owner-approved concept",
+      "approved_on": "2026-12-27",
+      "source": "Original THEUGRY concept generated and reviewed in project conversation; latest accepted revision",
+      "production_asset": false
+    }
+  ]
+}

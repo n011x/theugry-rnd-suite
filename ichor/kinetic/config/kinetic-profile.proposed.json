@@ -1,0 +1,41 @@
+{
+  "profile_status": "proposal_test_only",
+  "enabled": false,
+  "allow_pvp": false,
+  "capacity_e": 24.0,
+  "energy_per_final_hp": 1.0,
+  "per_hit_cap_e": 6.0,
+  "window_ticks": 40,
+  "window_cap_e": 8.0,
+  "arm_ticks": 120,
+  "cooldown_ticks": 500,
+  "arm_request_min_interval_ticks": 4,
+  "require_full_awakened_set": true,
+  "eligible_incoming": ["hostile_melee"],
+  "eligible_outgoing": ["sword_primary", "empty_hand_primary"],
+  "release": {
+    "radius_blocks": 3.5,
+    "damage_hp_before_target_mitigation": 6.0,
+    "max_targets": 12,
+    "knockback_candidate": 0.35,
+    "require_line_of_sight": true,
+    "include_primary_once": true,
+    "break_blocks": false
+  },
+  "lifecycle": {
+    "reset_charge_on_death_unequip_logout_dimension_change": true,
+    "retain_cooldown_during_server_session": true,
+    "persist_across_restart": false
+  },
+  "visual": {
+    "duration_ms": 1050,
+    "core_pulse_ms": 120,
+    "expansion_end_ms": 440,
+    "gold": "#D8AC57",
+    "violet": "#9B55E6",
+    "thread_highlight": "#D5B4FF",
+    "shadow_violet": "#5D329E",
+    "optional_refraction": false,
+    "max_full_detail_effects_candidate": 4
+  }
+}

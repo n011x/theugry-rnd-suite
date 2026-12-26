@@ -1,0 +1,13 @@
+{
+  "status": "design-candidate-not-runtime-config",
+  "atlas": 1024,
+  "idle": "#FFE1A0",
+  "thaumcraft": {
+    "body": "#B775FF",
+    "aspects": {"aer":"#FFE65C","ignis":"#FF542E","aqua":"#39C5FF","terra":"#55E65A","ordo":"#E8F0FF","perditio":"#A58DBF"}
+  },
+  "witchery": {"end":"#A65CFF","earth":"#79C84A","nether":"#FF4933"},
+  "ars": {"fire":"#FF733D","water_cold":"#42CFFF","earth_nature":"#79C84A","lightning":"#D1B1FF"},
+  "timingMs": {"attack":180,"hold":700,"release":450},
+  "notes": "Verify real mod categories/colors/IDs; keys are logical names, not API. Outer matrix rings stay gold. Kinetic Resonance excluded."
+}

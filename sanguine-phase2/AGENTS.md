@@ -1,0 +1,2 @@
+# A — scoped rules
+Прочитай ../AGENTS.md и ../HERDR_START.md. Не менять Phase1 Stage00–10; read-only аудит, isolated UX sandbox до Phase1 Stage09 acceptance (+10 если входит в поставку) и отдельного owner gate Stage11+. Scope и критерии — docs/PHASE_2_ABILITY_SELECTOR.md. Состояния и gameplay rules наследуются из фактически готовой Phase 1, не из предположений. Оба режима, common catalog, две quick cells, selected contextual RMB, hold/release selects not casts; horizontal blood drops for both. Native fallback. UI key conflict review с C/D, никакого ребаланса. 

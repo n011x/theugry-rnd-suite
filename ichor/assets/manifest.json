@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-27",
+  "status": "owner-provided Blockbench model snapshots, validated statically; verify current production checkout before edits",
+  "models": [
+    {
+      "role": "regular",
+      "provided_filename": "ichorcloth_armor_full.bbmodel",
+      "model": {
+        "path": "blockbench/models/ichorcloth_armor_full.bbmodel",
+        "sha256": "41744d9526ca02a57baa9cc5deceb421fc83cd7d7cf04650f87fbd3712589ee5",
+        "bytes": 1103648
+      },
+      "texture": {
+        "path": "blockbench/textures/ichorcloth_armor_full.png",
+        "sha256": "87749438f5c5eea1664c0bf1b8db871a6f829eb8a54bb448c45a9eb62e1692fd",
+        "bytes": 382487
+      },
+      "texture_storage": "embedded original PNG; extracted unmodified copy",
+      "format": {
+        "format_version": "5.0",
+        "model_format": "geckolib_model",
+        "box_uv": false
+      },
+      "resolution": {
+        "width": 1024,
+        "height": 1024
+      },
+      "elements": 601,
+      "groups": 37,
+      "animations": [
+        "animation.ichorcloth.idle",
+        "animation.ichorcloth.move",
+        "animation.ichorcloth.flight"
+      ],
+      "separate_emissive_masks_supplied": false
+    },
+    {
+      "role": "awakened",
+      "provided_filename": "awakened_ichorcloth_armor_full(1).bbmodel",
+      "model": {
+        "path": "blockbench/models/awakened_ichorcloth_armor_full.bbmodel",
+        "sha256": "b1bed6e7f8dc2d37b7de47027ed9fb0b5d406a0ae57ebbcbe10ecef616ca9efd",
+        "bytes": 1639374
+      },
+      "texture": {
+        "path": "blockbench/textures/awakened_ichorcloth_armor_full.png",
+        "sha256": "cef7c192312caf92e4efc5eaee548700b9b73a9fe111d6f281e1352e25876996",
+        "bytes": 765257
+      },
+      "texture_storage": "embedded original PNG; extracted unmodified copy",
+      "format": {
+        "format_version": "5.0",
+        "model_format": "geckolib_model",
+        "box_uv": false
+      },
+      "resolution": {
+        "width": 1024,
+        "height": 1024
+      },
+      "elements": 601,
+      "groups": 37,
+      "animations": [
+        "animation.awakened_ichorcloth.idle",
+        "animation.awakened_ichorcloth.move",
+        "animation.awakened_ichorcloth.flight",
+        "animation.awakened_ichorcloth.matrix",
+        "animation.awakened_ichorcloth.pulse",
+        "animation.awakened_ichorcloth.ascension"
+      ],
+      "separate_emissive_masks_supplied": false
+    }
+  ]
+}

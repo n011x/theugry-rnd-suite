@@ -1,0 +1,2 @@
+# A kickoff
+Включить в текущий HerdR, не открывать параллельную работу Phase1. Сверить её status/commit у активного owner. Read-only discovery каталога/хуков/input, design UX state matrix, две isolated прототипные раскладки, проверить reference art. После подтверждённого Gate Stage09 (+10 при необходимости) и owner GO — Stage11+ по docs/PHASE_2_ABILITY_SELECTOR.md. Client+dedicated, real ability catalog, server authority, native RMB, assign/remap, A/B owner review; staged rollback. 
