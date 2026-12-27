@@ -15,20 +15,26 @@
     "sanguine_phase2": {
       "repo": "n011x/theugry-sanguine-ascension",
       "commit": "48b008a0023429d89d4a0f5efb4e3da1affb1506",
-      "scope": "8 selected phase 2 and read-only dependency files; no Phase 1 development duplication"
+      "scope": "4 selected canonical Phase 2 files; 4 byte-identical dependency docs deduplicated into sanguine-phase1; do not start Phase 1 again"
     },
     "studio_runtime": {
       "repo": "gitlab.zvenir.tech/theugry/studio",
       "commit": "365d5bce6b3a88c4b4a1930a8f210fd1c07b1376",
       "status": "path confirmed, bytes not included; run importer"
+    },
+    "sanguine_phase1": {
+      "repo": "n011x/theugry-sanguine-ascension",
+      "branch": "rnd/sa01-foundation",
+      "commit": "30dd205d449277912fbd3f9d06cf47e513281bfd",
+      "scope": "all 43 source files; 3 entry documents annotated, original bytes verified before annotation; checkpoint incomplete Stage 01; source owner continues upstream"
     }
   },
   "files": [
     {
       "path": ".agents/skills/theugry-rnd-suite/SKILL.md",
-      "bytes": 634,
-      "sha256": "2ceee9ae89f692bac21b987171a0653a9b442ee7c97e965d10bc74fcc928fc8f",
-      "git_blob": "b3e71a593e065aa032b97ec342b6123590deadc8",
+      "bytes": 786,
+      "sha256": "95fcdbb450bf6b90c954152601e5cf0ae5d6f132f153ca384ac73e125f8eb621",
+      "git_blob": "60f0008336dbe9dc6f9e3444b875435164175179",
       "provenance": "suite_new"
     },
     {
@@ -40,30 +46,30 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 2832,
-      "sha256": "241c78c106a5379dcc567310477d9eda466809be1622b9a9f33f389d26cc28ca",
-      "git_blob": "2ecea657efffbe3c5f331ef4e5ddd44bf58268cd",
+      "bytes": 3453,
+      "sha256": "9b662d1db4693b584eeac04da9246ba832c23a8b57f060e26f3bea9e7ce569ca",
+      "git_blob": "bd0cb6f1292f6024a6dc6a3a9ea49599ae3d8b3e",
       "provenance": "suite_new"
     },
     {
       "path": "HERDR_START.md",
-      "bytes": 6334,
-      "sha256": "018adaa7fac795883686c03c3d270991312f55e32f716bff331b29e99f40c5e1",
-      "git_blob": "2e2940e4ac903fa554bcaf2920006dafdc87909b",
+      "bytes": 7879,
+      "sha256": "482d38c0a275374f606edf54cad5e45e8feb3c74f35453f1d56703e7c84ca850",
+      "git_blob": "7f17d6e9236cafefcb4509562aa87aca73370f4e",
       "provenance": "suite_new"
     },
     {
       "path": "README.md",
-      "bytes": 2510,
-      "sha256": "9d3900e823868664309a01b85e52e97fb9c6295967d4c2c0637cc055e3767b52",
-      "git_blob": "b79a69a0c50b6652a1bde7bdc4ee34f9ef5fd410",
+      "bytes": 2896,
+      "sha256": "ad3e6718d8e1290bed8dd660684b181911a4a227d4b36e3a52501d49e6a70829",
+      "git_blob": "6b47dc6eed0ccd23445341a282dc29574a6ba96c",
       "provenance": "suite_new"
     },
     {
       "path": "STATUS.md",
-      "bytes": 1982,
-      "sha256": "f8e6b05c0a1c5b77f0b578a74fd31f4980bd1da2b8802ef8d06fb0909fbf3b65",
-      "git_blob": "6de421c7983a10f5dd5b00642ee62eaab45be846",
+      "bytes": 2625,
+      "sha256": "d411ee9089f7f4f80b2dcbcf8af48a92cf64b0b524428005de11fc200a469fa6",
+      "git_blob": "210a7b1876cc078559c6fd0f0ab4384a86622497",
       "provenance": "suite_new"
     },
     {
@@ -762,6 +768,400 @@
       "upstream_blob": "3cea7627478fc5bc4b6ef6e4518a5e88e35cbc3f"
     },
     {
+      "provenance": "exact_upstream",
+      "upstream_blob": "5a668fc00c0874b37bca51354128a60accbec4ab",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/.agents/skills/sanguine-ascension-builder/SKILL.md",
+      "bytes": 5764,
+      "sha256": "02d05b130792279a6c48367aef99c17b08caa2e9a299a7540b263d63345a07e7",
+      "git_blob": "5a668fc00c0874b37bca51354128a60accbec4ab"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "12ddd53c702a269bcf0f220b4da9a79e035bb8ac",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/.gitignore",
+      "bytes": 139,
+      "sha256": "2080c7b7fbfc1a50edb6ac3aec0cc0dc20c7d209d6ad1cb2202d29130f25e4aa",
+      "git_blob": "12ddd53c702a269bcf0f220b4da9a79e035bb8ac"
+    },
+    {
+      "provenance": "suite_adapted",
+      "upstream_blob": "7665c9e9a85a1b8f23f303146e5462d58f708050",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/AGENTS.md",
+      "bytes": 5968,
+      "sha256": "7ebc5adbcb7063355c303223296ead89ad34d1dec8ab649dde7cd5e5362f8c8f",
+      "git_blob": "25cbfb688ae907052bf9d451c71eb21001008635"
+    },
+    {
+      "provenance": "suite_adapted",
+      "upstream_blob": "f9b8ddc4d039fdef77b5da6cf389b69e02993295",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/PROMPT_HERDR.md",
+      "bytes": 5609,
+      "sha256": "6641925949832d07cacef9186e91ad9bbb17cda325dcfffc6f803e714678073d",
+      "git_blob": "d22a7ffdb7bed0eb6bcc21dba01b1294d4ec1935"
+    },
+    {
+      "provenance": "suite_adapted",
+      "upstream_blob": "a98383b393d0bea160eb2ca563a3f0a5777759bf",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/README.md",
+      "bytes": 7628,
+      "sha256": "2d68f1aa501d1230c263d48042c216becf9558cb58459d4885989fba78a05ef5",
+      "git_blob": "40dbf7db54c35c9ca4d882e6b9965aeac4c9c18e"
+    },
+    {
+      "provenance": "suite_new",
+      "path": "sanguine-phase1/SUITE_CHECKPOINT.md",
+      "bytes": 4304,
+      "sha256": "a768e2e4105cd66c9e384ce21176b55cf8ea788310e24adf7154116306b46d00",
+      "git_blob": "31b2c158b896182cf7856512be74d465db7240ef"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "198bd7b94fc053d75982f759de9b336bae182903",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/build.gradle",
+      "bytes": 4140,
+      "sha256": "77b58661e5271eb67e5d70bf1886d3bcbb1b54427c49d72c3e2dbaaca8685d3f",
+      "git_blob": "198bd7b94fc053d75982f759de9b336bae182903"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "3d1c05eac74f59ed7fbcb730478d45c2df31732c",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/docs/ARCHITECTURE.md",
+      "bytes": 16046,
+      "sha256": "500341c430b9ed087d262ed3c2f3d4abbf3b302b4bf2adfe3e56b7d64d2389db",
+      "git_blob": "3d1c05eac74f59ed7fbcb730478d45c2df31732c"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "8e3ea3663bb410c01e7a9494eeb52f982fb853a8",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/docs/AUDIT.md",
+      "bytes": 12726,
+      "sha256": "d33f621ecda1d1b259e18468f1463d585fb23bc1215ad8b6d2218a1bd035fefd",
+      "git_blob": "8e3ea3663bb410c01e7a9494eeb52f982fb853a8"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "aeae225ebf79af28dcb9bf6a9b201618d1f07bbc",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/docs/AURA.md",
+      "bytes": 22020,
+      "sha256": "419e6b6375d87425cff2bcb88d00ab85e2a01065b9bc712c889368ae98b8edc9",
+      "git_blob": "aeae225ebf79af28dcb9bf6a9b201618d1f07bbc"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "10e0076f090e2c530b641ec151da6f2041422cb5",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/docs/BUILD.md",
+      "bytes": 3215,
+      "sha256": "8079117e06239834e65c57eff1cd06e3b074120bed446d7d77cfb302d01a85ce",
+      "git_blob": "10e0076f090e2c530b641ec151da6f2041422cb5"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "ab1acdf7d264cec740769c1cf4952787e0b26fb9",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/docs/BUILD_METHODOLOGY.md",
+      "bytes": 9747,
+      "sha256": "ddf25f130863069ac30678c2494d9e991641dc942aaedb6652068946fd02fdb2",
+      "git_blob": "ab1acdf7d264cec740769c1cf4952787e0b26fb9"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "6ef85b31a18179c05edf78b90c53b535880b41f2",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/docs/CANE_THROW.md",
+      "bytes": 11797,
+      "sha256": "9cb97d0d2a05a044d8652e841ade84f8dbeb2c2b2d8a870fdc55759feee5a8ce",
+      "git_blob": "6ef85b31a18179c05edf78b90c53b535880b41f2"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "07d6f8b4ffa05557e3b8b94530770c1cf0ee5caf",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/docs/DECISIONS.md",
+      "bytes": 12744,
+      "sha256": "32296f87867e79692e71b863155396c51c56cc91b94fcf7c24ebbefab0adc9fd",
+      "git_blob": "07d6f8b4ffa05557e3b8b94530770c1cf0ee5caf"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "3b15854070128612cab68fe8ed217a348fb6ad6c",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/docs/FALL.md",
+      "bytes": 12632,
+      "sha256": "168919f06d92222e0019e3e7b38eb5a196969f02307dde62520fb3bc4f7105ae",
+      "git_blob": "3b15854070128612cab68fe8ed217a348fb6ad6c"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "344734949d751f1bef710b32b0151448cbda2e0e",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/docs/GAMEPLAY.md",
+      "bytes": 15672,
+      "sha256": "c27c6f9ac7d125d421930668a6529b0754b2a749db12232031d92651f1282709",
+      "git_blob": "344734949d751f1bef710b32b0151448cbda2e0e"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "de84e95911dcdbaf5c427120be930f952ea5f079",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/docs/HANDOFF.md",
+      "bytes": 22732,
+      "sha256": "8e8ff7c4c73bb1ba67906dc625ab95a9317ab9bf7a26b2e9d2766f107bf0da9a",
+      "git_blob": "de84e95911dcdbaf5c427120be930f952ea5f079"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "3c0c773bcda337aa1e620f78df0ffbf61a7e0e0c",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/docs/IMPLEMENTATION_PLAN.md",
+      "bytes": 6072,
+      "sha256": "9b72e042babf732e20c0fafcc39a1501c5c42152bb85706dd8c53845383e8c79",
+      "git_blob": "3c0c773bcda337aa1e620f78df0ffbf61a7e0e0c"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "4aaf53f0fd5c87507cdc860487d51ad6b31b3ee5",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/docs/LORE.md",
+      "bytes": 4340,
+      "sha256": "aecb6396468edcc17c289c7470f7df2ee2092df181f19fe4b97ee55ab54b912b",
+      "git_blob": "4aaf53f0fd5c87507cdc860487d51ad6b31b3ee5"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "a5a1ae036a178ac8b0c9f05747bd6c25ecfb215c",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/docs/ORCHESTRATION.md",
+      "bytes": 6944,
+      "sha256": "c8f90e734586f8c8a1ba0c1029cbb7a7163cd80146d53c4f7f59b75e5053c6d2",
+      "git_blob": "a5a1ae036a178ac8b0c9f05747bd6c25ecfb215c"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "fcdb07dc1c1b328c6ed400a331c4a5ceef0c3b8b",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/docs/REGENERATION.md",
+      "bytes": 12414,
+      "sha256": "9379dd5b448421a784666cba9700215e45aee0e944398c49b88ae9dc83ed3624",
+      "git_blob": "fcdb07dc1c1b328c6ed400a331c4a5ceef0c3b8b"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "207807e65bfad9e1fba514668e624d101b1b0cd0",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/docs/SKILL_EVALUATION.md",
+      "bytes": 2061,
+      "sha256": "a60229f676f3538a4a7f6ed79028f3da4cfea35c9bbeb4cc34ee31925dd2923c",
+      "git_blob": "207807e65bfad9e1fba514668e624d101b1b0cd0"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "0d59744d09edabdad80dd0c5af8c355a34399158",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/docs/STEADFAST_HANDOFF.md",
+      "bytes": 4436,
+      "sha256": "3316275106296221383939b783090d1d4e8bc3bc98ea3ba408525d205d566d5f",
+      "git_blob": "0d59744d09edabdad80dd0c5af8c355a34399158"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "b45f8f27b9cf0759b9a20b8098fd5896b760f0c8",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/docs/VALIDATION.md",
+      "bytes": 9357,
+      "sha256": "90dbe1f6af6bd723d87964ef4fcff553ab505b2d2fe5f5ade98e18323c013078",
+      "git_blob": "b45f8f27b9cf0759b9a20b8098fd5896b760f0c8"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "4229cec9b93bd3d98814f878dd84b016e02c60a8",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/docs/VFX_HANDOFF.md",
+      "bytes": 11947,
+      "sha256": "f13530ef5c4fbe3553b0c8b029bd180101ebfb962729451bf88d84900b3295ff",
+      "git_blob": "4229cec9b93bd3d98814f878dd84b016e02c60a8"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "0531880a57068ecf10f1984f269242ec0b38ee4d",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/gradle.properties",
+      "bytes": 616,
+      "sha256": "c0ab2ad3d0102821fb2ef51ae0ebed1ce9a03d8446271ad35d41c53018c2816c",
+      "git_blob": "0531880a57068ecf10f1984f269242ec0b38ee4d"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "a6825211e76b4ad22f8ec89d9ef9d4be366d3f45",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/references/README.md",
+      "bytes": 4506,
+      "sha256": "e883b6267cb676c61ded6e7b716c86bbead5de6c66c1b535a0586628d9247bc5",
+      "git_blob": "a6825211e76b4ad22f8ec89d9ef9d4be366d3f45"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "ab45a79ef88ad12cd9c397130847221108c085b3",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/references/aura/armor-crimson-aura.webp",
+      "bytes": 178818,
+      "sha256": "d52801908009bb068508326a0f22a913351c9d7b0c720b0e86db57dc8ba7c357",
+      "git_blob": "ab45a79ef88ad12cd9c397130847221108c085b3"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "3863763c52442fa926b798c9a0e22dca0b5fab85",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/references/aura/caster-hud-dungeon.webp",
+      "bytes": 161404,
+      "sha256": "cbc132d5d9fdc3abb1b4e0be2d33ef73a880b8688b32750a6ee281c025f8d68f",
+      "git_blob": "3863763c52442fa926b798c9a0e22dca0b5fab85"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "9aa5e6aefa2dfc8dc974caf4b7a81491b7bf679f",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/references/aura/caster-hud-forest.webp",
+      "bytes": 156300,
+      "sha256": "c0afd8414cb0b112728cb3348a01de72fa96f5df7d28a689b20994b98480cbc4",
+      "git_blob": "9aa5e6aefa2dfc8dc974caf4b7a81491b7bf679f"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "838ee4e11ef68964201815db1eb5bebb3f70b2d7",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/references/aura/target-vignette.webp",
+      "bytes": 225726,
+      "sha256": "3dcdd18d0d1de765cb7e4e94655100ce63c9c37dca524408677c385ff8588f4e",
+      "git_blob": "838ee4e11ef68964201815db1eb5bebb3f70b2d7"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "2fdd68692cbbbb98c7cc9cb5c3bddd68f243e888",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/references/healing/heart-pulse.webp",
+      "bytes": 151342,
+      "sha256": "281bcacf98411ff3297b34bc969c11cbe7ea71cda693a97d329ffc82f15b0691",
+      "git_blob": "2fdd68692cbbbb98c7cc9cb5c3bddd68f243e888"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "f96391b43912fea580fd5215c2dec7b213c444d2",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/references/throw/cane-throw-motion.mp4",
+      "bytes": 4323573,
+      "sha256": "2bc499caf9ca586aff554f4999deef69cd13e8d1666e174d1fa0130a649278a0",
+      "git_blob": "f96391b43912fea580fd5215c2dec7b213c444d2"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "36e38e9b57dd41f52448653104aac3d0a77826ff",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/references/throw/cane-throw-storyboard.webp",
+      "bytes": 253676,
+      "sha256": "0dfff777dedfc686093d6f00e189daf25f054e1b4b9906f5f34c09c02b451fe7",
+      "git_blob": "36e38e9b57dd41f52448653104aac3d0a77826ff"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "3490a24386b8a24fe55295e8e3b250e82af3e463",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/reports/00/summary.md",
+      "bytes": 12087,
+      "sha256": "20f6171d1a21b1da473a11bc9fcd6005bb8f0dcc7d701d766fa1af200f8550cb",
+      "git_blob": "3490a24386b8a24fe55295e8e3b250e82af3e463"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "ef5ff0ca4fc6d327343397b057dc80863ed74b57",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/reports/01/summary.md",
+      "bytes": 8793,
+      "sha256": "50f5d8b5bf66bb3535712bcfdec742963f1f7636fbccddbdc575387b3eae7f5e",
+      "git_blob": "ef5ff0ca4fc6d327343397b057dc80863ed74b57"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "ce37987def96fac7b23790fe05ef2ccf791737a6",
+      "upstream_mode": "100755",
+      "path": "sanguine-phase1/scripts/verify-foundation.sh",
+      "bytes": 14770,
+      "sha256": "2fbad9660142c002b87188c509b1645e8b6b3dc1af1c99b7687cadf01d603035",
+      "git_blob": "ce37987def96fac7b23790fe05ef2ccf791737a6"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "657f2752b18b01eabe6a88e0cf91d937cc7254c5",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/settings.gradle",
+      "bytes": 230,
+      "sha256": "a41586f1853c3e75152144e64065a9963ae11de4b0851b3fc3b84000dd2a584e",
+      "git_blob": "657f2752b18b01eabe6a88e0cf91d937cc7254c5"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "bbc56368de536fd666427baaa9d710c8d2231f78",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/src/main/java/dev/sanguine/ascension/SanguineAscension.java",
+      "bytes": 284,
+      "sha256": "23335f06ca4e91f69e136edf2a0a33cfa453834bfdaaaf635ce9aee4e79a0886",
+      "git_blob": "bbc56368de536fd666427baaa9d710c8d2231f78"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "098c5e10b4a5e4052d30bdcb1e0ce69dab557755",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/src/main/java/dev/sanguine/ascension/client/SanguineAscensionClient.java",
+      "bytes": 373,
+      "sha256": "922e9273a714d2b21de6cf4e1b699cec948f67e4576867ac9a9609a489836e3d",
+      "git_blob": "098c5e10b4a5e4052d30bdcb1e0ce69dab557755"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "1fed2379e967ef9087ff99cf4ddbc47cd7e45550",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/src/main/resources/META-INF/neoforge.mods.toml",
+      "bytes": 582,
+      "sha256": "b034d4a3a314d41e732e2bc02434445c312f2c5033427eb49a7725bfc152e5b5",
+      "git_blob": "1fed2379e967ef9087ff99cf4ddbc47cd7e45550"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "1ae4e43e71e5ddae2b55a426420fa771ca6ac0b2",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/src/test/java/dev/sanguine/ascension/core/IntentGateTest.java",
+      "bytes": 8207,
+      "sha256": "7e49ef5b293a56009c3ca504192eeb0a66fb1e0b437095a19570db273753936c",
+      "git_blob": "1ae4e43e71e5ddae2b55a426420fa771ca6ac0b2"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "8a08c47c6908433d55286a6d0031b98a16b5898d",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/src/test/java/dev/sanguine/ascension/core/IntentTest.java",
+      "bytes": 2675,
+      "sha256": "c9fe303ec770af3c96a928a0023bd159431582a45a846cb186ccaeeec067abe6",
+      "git_blob": "8a08c47c6908433d55286a6d0031b98a16b5898d"
+    },
+    {
+      "provenance": "exact_upstream",
+      "upstream_blob": "73d802b230eaf81eaf51b4f7d3f003d7c194a79d",
+      "upstream_mode": "100644",
+      "path": "sanguine-phase1/src/test/java/dev/sanguine/ascension/core/ServerPolicyTest.java",
+      "bytes": 2603,
+      "sha256": "f83ecc3a81c415ca28ff27081ec05e518ef8e2a5063b31bb577ac5617020f1cf",
+      "git_blob": "73d802b230eaf81eaf51b4f7d3f003d7c194a79d"
+    },
+    {
       "path": "sanguine-phase2/.agents/skills/sanguine-phase2/SKILL.md",
       "bytes": 508,
       "sha256": "c0161a14e64b90f3df4696be3259d3b06d53fe9beaaf1983e04b6a989277b64d",
@@ -778,9 +1178,9 @@
     },
     {
       "path": "sanguine-phase2/README.md",
-      "bytes": 799,
-      "sha256": "71c7d6a37171d8a176abab0f2fbc96f51f586f6f1bb072d1505427fd43daddf2",
-      "git_blob": "8f18d154daad780f1350491876604a9f2dca11eb",
+      "bytes": 1015,
+      "sha256": "dc8a7cf6127cb24ce7912f356540e6dcb59cc23b64f272a1caebf2a2bd7d6746",
+      "git_blob": "0ac5e562e762062266e6ff07d73c93dfb1d76a13",
       "provenance": "suite_adapted",
       "upstream_blob": "676b601bdae81c19d926fe5bfcc59ebadae3f14e"
     },
@@ -792,44 +1192,12 @@
       "provenance": "suite_new"
     },
     {
-      "path": "sanguine-phase2/docs/ARCHITECTURE.md",
-      "bytes": 16046,
-      "sha256": "500341c430b9ed087d262ed3c2f3d4abbf3b302b4bf2adfe3e56b7d64d2389db",
-      "git_blob": "3d1c05eac74f59ed7fbcb730478d45c2df31732c",
-      "provenance": "exact_upstream",
-      "upstream_blob": "3d1c05eac74f59ed7fbcb730478d45c2df31732c"
-    },
-    {
-      "path": "sanguine-phase2/docs/DECISIONS.md",
-      "bytes": 12744,
-      "sha256": "32296f87867e79692e71b863155396c51c56cc91b94fcf7c24ebbefab0adc9fd",
-      "git_blob": "07d6f8b4ffa05557e3b8b94530770c1cf0ee5caf",
-      "provenance": "exact_upstream",
-      "upstream_blob": "07d6f8b4ffa05557e3b8b94530770c1cf0ee5caf"
-    },
-    {
-      "path": "sanguine-phase2/docs/GAMEPLAY.md",
-      "bytes": 15672,
-      "sha256": "c27c6f9ac7d125d421930668a6529b0754b2a749db12232031d92651f1282709",
-      "git_blob": "344734949d751f1bef710b32b0151448cbda2e0e",
-      "provenance": "exact_upstream",
-      "upstream_blob": "344734949d751f1bef710b32b0151448cbda2e0e"
-    },
-    {
       "path": "sanguine-phase2/docs/PHASE_2_ABILITY_SELECTOR.md",
       "bytes": 30065,
       "sha256": "fbf51380350535d527637a45fc0cb27640b72f7f1576cbc320f6c92e50be5958",
       "git_blob": "28eaef4393ec6b40f20bdfd5d59851b3419ae718",
       "provenance": "exact_upstream",
       "upstream_blob": "28eaef4393ec6b40f20bdfd5d59851b3419ae718"
-    },
-    {
-      "path": "sanguine-phase2/docs/VALIDATION.md",
-      "bytes": 9357,
-      "sha256": "90dbe1f6af6bd723d87964ef4fcff553ab505b2d2fe5f5ade98e18323c013078",
-      "git_blob": "b45f8f27b9cf0759b9a20b8098fd5896b760f0c8",
-      "provenance": "exact_upstream",
-      "upstream_blob": "b45f8f27b9cf0759b9a20b8098fd5896b760f0c8"
     },
     {
       "path": "sanguine-phase2/references/phase-2/README.md",
@@ -864,17 +1232,18 @@
     },
     {
       "path": "shared/BALANCE_CANDIDATES.md",
-      "bytes": 2423,
-      "sha256": "d0ad59e68c521903a840e5b8e4df466dcfa2b3fe080807eef4216609a5f88282",
-      "git_blob": "ad7cb0274b99f682189e66fd92dfc9ab7041d12e",
+      "bytes": 2830,
+      "sha256": "97a7ca76efc3dc6a6e90d19ba8050066c3ab1b74c527edbbf1e5a125e05d55b5",
+      "git_blob": "ddc9a16c86c868652ed73e850593b6e85094dc8f",
       "provenance": "suite_new"
     },
     {
       "path": "shared/CONTRACTS.md",
-      "bytes": 1768,
-      "sha256": "05e50f190d07c0c24cb29828da2ebe187aad8daa4de779b66317cb18422ca177",
-      "git_blob": "1c48add51e29641689d7bfd31e88857784241c16",
+      "bytes": 1889,
+      "sha256": "c1deb152f5f62ec920c27e864004142eeb0e96036159943e74bebf05cf2c02f6",
+      "git_blob": "ee23e0086d9eff603b1dd55e53c6909646a84ae4",
       "provenance": "suite_new"
     }
-  ]
+  ],
+  "suite_update": "Phase 1 checkpoint pinned; Phase 2 separate; no upstream branches merged or modified"
 }

@@ -3,6 +3,7 @@
 
 | ID | Решение | Статус |
 |---|---|---|
+| BAL-A1 | Phase 1 Sanguine: сохранены исходные решения D01–D11 и предварительный профиль из [HANDOFF](../sanguine-phase1/docs/HANDOFF.md) / [DECISIONS](../sanguine-phase1/docs/DECISIONS.md) | не пересогласовывать, не менять до балансировки; отсутствующие подтверждения явно blocked |
 | BAL-A | Phase 2 Sanguine не изменяет кровь, damage, cooldown, tier и механику Phase 1; только UI/inputs | сохранить verified baseline |
 | BAL-B | Ichor Convergence только реагирующий визуал; 0 новых боевых бонусов | сохранить baseline |
 | BAL-C | Pactbound Phase 1 не изменяет стоимость маны, прогрессию, glyph unlock, рецепты, damage | сохранить baseline |
