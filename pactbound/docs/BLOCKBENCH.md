@@ -1,5 +1,7 @@
 # Blockbench production method — три гримуара (mandatory)
 
+> Политика suite: [ORCHESTRATION](../../shared/ORCHESTRATION.md) — нет фиксированного потолка числа независимых воркеров; Astra 6.3 High непосредственно выполняет 3D/Blockbench/VFX. Исторические назначения моделей/координатора уступают этой политике; технические gates и контракты сохраняются.
+
 **Source of truth**: references/approved/01-grimoire-progression.png (owner approved, 27.12.2026). Использовать существующий Blockbench MCP уже применявшийся в THEUGRY. Дополнительно изучить https://github.com/n011x/theugry-armor-builder (AGENTS.md, skill, methodology) и применить производственный цикл, но не копировать броневой rig. Реальная vanilla/Ars model origin, display contexts и renderer важнее предположений с концепт-листа.
 
 ## B0. Native audit

@@ -2,7 +2,7 @@
 Единый комплект четырёх независимых направлений в существующую экосистему THEUGRY. Это комплект разработки, а не четыре готовых JAR и не production checkout.
 
 **Единственная точка запуска для HerdR:** [HERDR_START.md](HERDR_START.md).  
-[Правила агентов](AGENTS.md) · [Статус и ворота](STATUS.md) · [Общие контракты](shared/CONTRACTS.md) · [Предварительный баланс](shared/BALANCE_CANDIDATES.md) · [Инвентарь и происхождение](MANIFEST.json).
+[Правила агентов](AGENTS.md) · [Статус и ворота](STATUS.md) · [Оркестрация без лимита воркеров](shared/ORCHESTRATION.md) · [Общие контракты](shared/CONTRACTS.md) · [Предварительный баланс](shared/BALANCE_CANDIDATES.md) · [Инвентарь и происхождение](MANIFEST.json).
 
 | Поток | Содержание | Начало |
 |---|---|---|

@@ -1,5 +1,7 @@
 # Методология разработки Sanguine Ascension — THEUGRY
 
+> Политика suite: [ORCHESTRATION](../../shared/ORCHESTRATION.md) — нет фиксированного потолка числа независимых воркеров; Astra 6.3 High непосредственно выполняет 3D/Blockbench/VFX. Исторические назначения моделей/координатора уступают этой политике; технические gates и контракты сохраняются.
+
 Статус: handoff, утверждённая архитектура и профиль прототипа; исходный игровой код не создан. Начать с Gate 0, не с production.
  
 ## Источники и порядок доверия
@@ -8,11 +10,11 @@
 
 ## Оркестрация HerdR
 Обновлённые правила запуска и распределения задач: [ORCHESTRATION.md](ORCHESTRATION.md); не путать design-ready и runtime-ready.
-- Coordinator Astra 6.3 High (или доступный эквивалент с сильным reasoning): план, адаптеры/архитектура, проверка версии и решений, TDD gate, code review, интеграция, журнал рисков. Не делегировать ответственность за итог.
-- Implementation worker: проверенная сильная coding-модель; сложные hooks, mortality/healing, timings/escrow — Astra High либо равноценный, мелкие независимые реализации — Gemini/AntiGravity Neon или доступный эквивалент после smoke.
+- Existing Vlad HerdR coordinator and delegated leads: plan, compatibility contracts, stage gates, code review, integration and risk log; no fixed number of workers, do not rerun accepted checkpoint. Coordinator owns acceptance, not all implementation.
+- Implementation workers: Gemini Neon and strong available coding profiles; parallelize independently scoped hooks, mortality/healing, timings/escrow, C2S, config, tests, with one writer per conflicting resource. Astra High can additionally review complex architecture, not replace visual role.
 - QA/compatibility worker (Gemini/AntiGravity Neon рекомендован для runtime и тестов, при доступности): изолированная сборка, 2 клиента / dedicated, test artifacts, CI, нагрузка, видео логов и сравнение. Не тот же агент, что написал критический код.
-- Art/VFX worker Astra High для анализа утверждённых визуалов и инженерии render/shader, при необходимости Blockbench MCP, существующая модель как reference, НЕ собирать новую броню или cane. QA-worker проверяет интеграцию и читаемость, Sodium/Iris, shader on/off. Лоровед/сценарист проверяют терминологию, guidebook и отсутствие новых механик/лор-сущностей.
-- Каждый worker получает ticket scope, allowed paths, forbidden changes, expected acceptance, exact deps, worktree/branch и отчёт; никакого одновременного изменения одного файла без coordinator. Если роль/модель недоступна, явно указать замену. Число агентов не цель; параллелить VFX концепты и аудит/QA подготовку, а не зависимые feature stages.
+- Art/3D/Blockbench/animation/VFX workers: Astra 6.3 High mandatory for direct authored visual work, including render/shader art and masks; use existing model and Blockbench MCP where relevant, НЕ собирать новую броню или cane. Multiple independent visual packets are allowed before runtime integration; QA verifies Sodium/Iris, shader on/off, readability. Lore/scenario workers check consistency independently.
+- Каждый worker получает ticket scope, allowed paths, forbidden changes, expected acceptance, exact deps, worktree/branch и отчёт; никакого одновременного изменения одного файла без coordinator. Если обязательная Astra 6.3 High недоступна, блокировать только её visual ticket и сообщить; для инженерных ролей указать реальный профиль. Нет максимума числа агентов; параллелить независимые VFX, audit, QA и feature tickets, интегрировать только после зависимых gates.
 - Владелец одобрил подготовку handoff для агентов и архитектуру. Самостоятельная разработка только в личной приватной R&D ветке после Gate 0; изменение THEUGRY GitLab, серверных настроек, клиента/лаунчера, публичная публикация или деплой — отдельное явное разрешение и Common release gate.
 
 ## Инженерный метод

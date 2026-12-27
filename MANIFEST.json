@@ -5,17 +5,17 @@
     "ichor": {
       "repo": "n011x/theugry-ichor-convergence",
       "commit": "2b6971b8fc3d763de3788fe4c9d379d1d6190b24",
-      "scope": "all 67 files; suite-specific wrappers amended"
+      "scope": "all 67 files; suite-specific wrappers amended; orchestration instructions harmonized with latest owner policy"
     },
     "pactbound": {
       "repo": "n011x/theugry-pactbound",
       "commit": "b0f220b9de0cc92a05a6e76b7a0b3a66edcca35b",
-      "scope": "all 19 files; suite-specific wrappers amended"
+      "scope": "all 19 files; suite-specific wrappers amended; orchestration instructions harmonized with latest owner policy"
     },
     "sanguine_phase2": {
       "repo": "n011x/theugry-sanguine-ascension",
       "commit": "48b008a0023429d89d4a0f5efb4e3da1affb1506",
-      "scope": "4 selected canonical Phase 2 files; 4 byte-identical dependency docs deduplicated into sanguine-phase1; do not start Phase 1 again"
+      "scope": "4 selected canonical Phase 2 files; 4 byte-identical dependency docs deduplicated into sanguine-phase1; do not start Phase 1 again; orchestration instructions harmonized with latest owner policy"
     },
     "studio_runtime": {
       "repo": "gitlab.zvenir.tech/theugry/studio",
@@ -26,15 +26,15 @@
       "repo": "n011x/theugry-sanguine-ascension",
       "branch": "rnd/sa01-foundation",
       "commit": "30dd205d449277912fbd3f9d06cf47e513281bfd",
-      "scope": "all 43 source files; 3 entry documents annotated, original bytes verified before annotation; checkpoint incomplete Stage 01; source owner continues upstream"
+      "scope": "all 43 source files; entry documents, orchestration/skill/methodology adapted to latest suite owner policy; checkpoint incomplete Stage 01; source owner/team continues upstream; runtime code/ref assets/reports unchanged"
     }
   },
   "files": [
     {
       "path": ".agents/skills/theugry-rnd-suite/SKILL.md",
-      "bytes": 786,
-      "sha256": "95fcdbb450bf6b90c954152601e5cf0ae5d6f132f153ca384ac73e125f8eb621",
-      "git_blob": "60f0008336dbe9dc6f9e3444b875435164175179",
+      "bytes": 1318,
+      "sha256": "9908afa7e27788f8a3b6ef19a04d108f01110b1f62d9b724573a932916dd77d4",
+      "git_blob": "96a1cb387c4e2b973fca86520ede09d775f4477a",
       "provenance": "suite_new"
     },
     {
@@ -46,62 +46,62 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 3453,
-      "sha256": "9b662d1db4693b584eeac04da9246ba832c23a8b57f060e26f3bea9e7ce569ca",
-      "git_blob": "bd0cb6f1292f6024a6dc6a3a9ea49599ae3d8b3e",
+      "bytes": 4601,
+      "sha256": "60c0d103cd896ded46de5351fda4eb2e3954622c33855131dc4e46e24d4195c2",
+      "git_blob": "b4e92c9773b693182b390c344caa760ee0c072d5",
       "provenance": "suite_new"
     },
     {
       "path": "HERDR_START.md",
-      "bytes": 7879,
-      "sha256": "482d38c0a275374f606edf54cad5e45e8feb3c74f35453f1d56703e7c84ca850",
-      "git_blob": "7f17d6e9236cafefcb4509562aa87aca73370f4e",
+      "bytes": 9197,
+      "sha256": "c1b7415dfeb3e2027a87700e6ef111639ba0af96b9b676c08c8e3e04a257d8fa",
+      "git_blob": "ec3e4bf9d19733cde57602a76791ee5c106f69ce",
       "provenance": "suite_new"
     },
     {
       "path": "README.md",
-      "bytes": 2896,
-      "sha256": "ad3e6718d8e1290bed8dd660684b181911a4a227d4b36e3a52501d49e6a70829",
-      "git_blob": "6b47dc6eed0ccd23445341a282dc29574a6ba96c",
+      "bytes": 2986,
+      "sha256": "6ec3cdcc6d31961c3cce486b3511e1652219f74204ac9e90576752e063b2d066",
+      "git_blob": "cb20b6b9fc3e70b0e035a9056f1355449c736250",
       "provenance": "suite_new"
     },
     {
       "path": "STATUS.md",
-      "bytes": 2625,
-      "sha256": "d411ee9089f7f4f80b2dcbcf8af48a92cf64b0b524428005de11fc200a469fa6",
-      "git_blob": "210a7b1876cc078559c6fd0f0ab4384a86622497",
+      "bytes": 3058,
+      "sha256": "5593c0e18d7db87b3e63eb958a6c0376c3431ef8bc4139dc25c933facdc48424",
+      "git_blob": "e9868189f5b377a57829f23bb45171d673eb44b4",
       "provenance": "suite_new"
     },
     {
       "path": "ichor/.agents/skills/ichor-convergence/SKILL.md",
-      "bytes": 3278,
-      "sha256": "ac64e8624e3bee7609454afbde0ae7f1c32ae025184133f6a0106db9266815d4",
-      "git_blob": "3ab3a9b03e634f215db78c1a5910bd4b2ccfe74f",
-      "provenance": "exact_upstream",
+      "bytes": 4067,
+      "sha256": "a102dcaadfa523f4f24bf19e5aff8e943b3622ac0c8ba2490ed81f98e97fc3bd",
+      "git_blob": "8d44b58b7c1c4ea5257a3a326ade1aa65088e948",
+      "provenance": "suite_adapted",
       "upstream_blob": "3ab3a9b03e634f215db78c1a5910bd4b2ccfe74f"
     },
     {
       "path": "ichor/.agents/skills/ichor-convergence/references/armory-methodology-snapshot.md",
-      "bytes": 17179,
-      "sha256": "23d9e497096df40e01fb5e8f9914de9fe3598150f6969c05097da79077ce2815",
-      "git_blob": "87ddaea2c884a943bbf9375c8f7e8f8909d3df51",
-      "provenance": "exact_upstream",
+      "bytes": 17868,
+      "sha256": "bdb71fbd22ba6d5a9b9d91d694713fceb1defeb8a8da4def56bb5093148ad4b4",
+      "git_blob": "6336f2ace273ffb7bce2a9b28595b09e3748e732",
+      "provenance": "suite_adapted",
       "upstream_blob": "87ddaea2c884a943bbf9375c8f7e8f8909d3df51"
     },
     {
       "path": "ichor/.agents/skills/ichor-convergence/references/armory-skill-snapshot.md",
-      "bytes": 6869,
-      "sha256": "956be7e2d517fe943cf3580413b058adfc9bac6f869caec42a9b2bbbc342902d",
-      "git_blob": "35601639ed65bf0a7985e5e24e2b21a8e54ce753",
-      "provenance": "exact_upstream",
+      "bytes": 7348,
+      "sha256": "1fe67a65faf4077aeb622a8473ac07c175a4b88185a3cf0f754025b4d0e14b14",
+      "git_blob": "233b22fb3c284c97925307176f223c914585d5d0",
+      "provenance": "suite_adapted",
       "upstream_blob": "35601639ed65bf0a7985e5e24e2b21a8e54ce753"
     },
     {
       "path": "ichor/.agents/skills/kinetic-resonance/SKILL.md",
-      "bytes": 1949,
-      "sha256": "ae7b4057029cb19b8f8077015f4bab3650c7e3f12d9d2cbdcd5b78331998f50c",
-      "git_blob": "ed4cd6f43d55a0005f0a62793d840f15038cd992",
-      "provenance": "exact_upstream",
+      "bytes": 2580,
+      "sha256": "c11ffd73c8d3907717371ac3040025b6d4b2c9333b99e4aa47121db1ed15ac55",
+      "git_blob": "2096cceeb172d2ce49923b481f77afaa99381a55",
+      "provenance": "suite_adapted",
       "upstream_blob": "ed4cd6f43d55a0005f0a62793d840f15038cd992"
     },
     {
@@ -114,17 +114,17 @@
     },
     {
       "path": "ichor/AGENTS.md",
-      "bytes": 6286,
-      "sha256": "23c3c092844ad034bb1f596ea89d77ba8ac177b4e3a6e95aeb51c9e16996d6ce",
-      "git_blob": "6ea823be6a5dbe3c54bef71c4bceb737366dc349",
+      "bytes": 6750,
+      "sha256": "20ea8e253a6fbf65eae3c5dacbffcdd458f6eb38d7bd66f4312d18debd858518",
+      "git_blob": "abc2efc0372b37b0811d7cd0adfaf70bb5ad9b8b",
       "provenance": "suite_adapted",
       "upstream_blob": "cd90e111f7ae176f46edbc517b24170f5160443a"
     },
     {
       "path": "ichor/HERDR_START.md",
-      "bytes": 2479,
-      "sha256": "eb7895b139f519518ee295cedd47882ffb6a43315327e05114c6792eeba1df51",
-      "git_blob": "712ae43d90818076a95bf26b035988a8dddafc4d",
+      "bytes": 3277,
+      "sha256": "3c823859c4fed0d8198917bc4ebe74468ecf7cdf83f9b1a685eff761c1b460cb",
+      "git_blob": "513bba971c50caa09f8f4db571a81cb1d936cb13",
       "provenance": "suite_adapted",
       "upstream_blob": "15cc305c49602e6b6c7f4323551c0fdb58e019cb"
     },
@@ -217,10 +217,10 @@
     },
     {
       "path": "ichor/docs/METHODOLOGY.md",
-      "bytes": 4038,
-      "sha256": "e033e7dccd2f309a4de7ca572c50b1212eaff317647a05a97f75fcd0d7ffa788",
-      "git_blob": "d13e030411ab30de29869b3d7848dc4c889c16ae",
-      "provenance": "exact_upstream",
+      "bytes": 4962,
+      "sha256": "52d405af9065b96c9ec023298d04b7a215b87c75a6ddc9e4de5983cd43fc7ccd",
+      "git_blob": "4e56a9b9b8d5c4ad21b3af97bb0b96aa684ef973",
+      "provenance": "suite_adapted",
       "upstream_blob": "d13e030411ab30de29869b3d7848dc4c889c16ae"
     },
     {
@@ -233,17 +233,17 @@
     },
     {
       "path": "ichor/kinetic/AGENTS.md",
-      "bytes": 4242,
-      "sha256": "8309ae3edcf00a414365a279fb33f6030724ebb9603eee2e1cf8efbde896afb4",
-      "git_blob": "29606c521886f1ba83ed62d82135f48173e66bea",
+      "bytes": 4945,
+      "sha256": "669cc21df880693a9157c528f5f3a32ab140b5ba59bb2555d52e618d13526b25",
+      "git_blob": "d3bdf8a823ba45f47f82e9988553cac445f26498",
       "provenance": "suite_adapted",
       "upstream_blob": "88f1c1c576732dd9ef26bdfd5bb168a0071b2489"
     },
     {
       "path": "ichor/kinetic/HERDR_START.md",
-      "bytes": 4878,
-      "sha256": "c4cd20de2dff7c0778faf8d76e4e403dcea4555444f05ba3cb28c9738e6c1acd",
-      "git_blob": "3f2ccb81f534dd1e583a1218f6ce9cb603587fc6",
+      "bytes": 5609,
+      "sha256": "2485a62a80bd622e19c32ef5fa0832fb87cf0c8b14b17e828a2dfa12602b329b",
+      "git_blob": "aa6d6bc85b5960abdfa2cc0338f751370d5f46cd",
       "provenance": "suite_adapted",
       "upstream_blob": "b308bb9db79161811e40cb5d1896bb5ec9b50966"
     },
@@ -281,10 +281,10 @@
     },
     {
       "path": "ichor/kinetic/docs/ASSET-PIPELINE.md",
-      "bytes": 4200,
-      "sha256": "cf3a01c572daf4ea891b34c0ab99e33005aaf7106ff8b9efbd225db7517a6182",
-      "git_blob": "0e318a8a73a610ab32cd6e41891dff179494664a",
-      "provenance": "exact_upstream",
+      "bytes": 4673,
+      "sha256": "7274c053006ecd76e9e3c7c0456415fea504f3332f5a7c80e278d14b610aa5ff",
+      "git_blob": "eb363bc402a22968e81e885bf8a4124fdf89c883",
+      "provenance": "suite_adapted",
       "upstream_blob": "0e318a8a73a610ab32cd6e41891dff179494664a"
     },
     {
@@ -337,10 +337,10 @@
     },
     {
       "path": "ichor/kinetic/prompts/NANO_BANANA_3.md",
-      "bytes": 6861,
-      "sha256": "9c98a16da39024a4e32ebcb0d5ba2754edd67fd27cadccf971877694e6b2e1e2",
-      "git_blob": "9071d889554237f90726d2db2c72654977447c99",
-      "provenance": "exact_upstream",
+      "bytes": 6951,
+      "sha256": "6310f9be5fb899c1c7cb77b2bad6c6e7ffc64708d0679f7ea9c3dcaca4aa8223",
+      "git_blob": "b2bcfc7a1ad75cde21b8f571a9966351e732b64c",
+      "provenance": "suite_adapted",
       "upstream_blob": "9071d889554237f90726d2db2c72654977447c99"
     },
     {
@@ -369,18 +369,18 @@
     },
     {
       "path": "ichor/kinetic/tasks/ROADMAP.md",
-      "bytes": 2885,
-      "sha256": "eacdd1205831fe32f9dd4267cf64952afdf37b014fb6522aec9cc64009962f91",
-      "git_blob": "9adf6b2337de1f6cf30efc6b2542749b4d8013ee",
-      "provenance": "exact_upstream",
+      "bytes": 3540,
+      "sha256": "d7950ecd9955a17269bb8ed94e9c4ca97e822011ce9c34d0225d0a5d49bf6bd6",
+      "git_blob": "e15ed69a8166a45865d8ac3a65e1772250060726",
+      "provenance": "suite_adapted",
       "upstream_blob": "9adf6b2337de1f6cf30efc6b2542749b4d8013ee"
     },
     {
       "path": "ichor/kinetic/tasks/WORKER-PACKETS.md",
-      "bytes": 2540,
-      "sha256": "3382626068b8842d9015f896922c97e810adbe5a64e469c238f1d3cac4e0308c",
-      "git_blob": "1c6a182e7c7022de3ea02af67405c729ea537c0d",
-      "provenance": "exact_upstream",
+      "bytes": 3166,
+      "sha256": "cfdf247bcdee60769a79b131c64fe6174e026df0f5c7e54ce4dd1fb7f877c92c",
+      "git_blob": "8594458213b7590ece748cec52adfa6b96eb8f7e",
+      "provenance": "suite_adapted",
       "upstream_blob": "1c6a182e7c7022de3ea02af67405c729ea537c0d"
     },
     {
@@ -617,17 +617,17 @@
     },
     {
       "path": "pactbound/.agents/skills/ars-nouveau-restock/SKILL.md",
-      "bytes": 1668,
-      "sha256": "90ef18d2aea7a416d21e79154785918dabea50d772b10445b2c7acfbe886acee",
-      "git_blob": "c0e74c0757326c616272dc42b2d16ae579486b3d",
-      "provenance": "exact_upstream",
+      "bytes": 2249,
+      "sha256": "26523cc81f31991d3131be4ba1fb2ae40f621cad07dd4934e9aba86e870244ce",
+      "git_blob": "4b67b72eedd5236cd73a39bd14e910570bdd490a",
+      "provenance": "suite_adapted",
       "upstream_blob": "c0e74c0757326c616272dc42b2d16ae579486b3d"
     },
     {
       "path": "pactbound/AGENTS.md",
-      "bytes": 4743,
-      "sha256": "a3f02c6d610426fa0fe445738748bb2eef0a6e794e896e5a366f29a744572111",
-      "git_blob": "d0120ef3d0f898888a01aebd40a79fb06a7aba3c",
+      "bytes": 5313,
+      "sha256": "89a9db2e5f2bf57d11ef774f513f2a9b7ecdbb119c2ac37edc5a7e33a521cdf2",
+      "git_blob": "2cb144be6498053c9d2ee3c3a75522b27589d15a",
       "provenance": "suite_adapted",
       "upstream_blob": "a8ec09b297ee8afaec3af08fa187f7ab154e11d7"
     },
@@ -649,10 +649,10 @@
     },
     {
       "path": "pactbound/docs/BLOCKBENCH.md",
-      "bytes": 6205,
-      "sha256": "15bda8905fe2309fece39df0f3c40f18b6d6102571cd80c73abe8a80d11a71a3",
-      "git_blob": "fec4748dbf035650c2d5fffcc7703ae9763d000d",
-      "provenance": "exact_upstream",
+      "bytes": 6675,
+      "sha256": "ecf091ab9edbac6c338ca9a0f25216f313a362554fca2b065488f11e3e43587c",
+      "git_blob": "6802f394809958176d76dedda8e1224df22ec11b",
+      "provenance": "suite_adapted",
       "upstream_blob": "fec4748dbf035650c2d5fffcc7703ae9763d000d"
     },
     {
@@ -665,10 +665,10 @@
     },
     {
       "path": "pactbound/docs/METHODOLOGY.md",
-      "bytes": 6439,
-      "sha256": "42089ba059f3d460de66e4226e321322f995887b495f27a711d0e9a851b5b634",
-      "git_blob": "3dace8281f83254436fe4e8b1ea2d5835b1a25ea",
-      "provenance": "exact_upstream",
+      "bytes": 7267,
+      "sha256": "633169085626da86e2daa1ec71481165bbf92b5766ccc0036fb64a8050c46d21",
+      "git_blob": "df341d5b63ef8ce1bbe8cc94464e84b44729828f",
+      "provenance": "suite_adapted",
       "upstream_blob": "3dace8281f83254436fe4e8b1ea2d5835b1a25ea"
     },
     {
@@ -681,9 +681,9 @@
     },
     {
       "path": "pactbound/prompts/START.md",
-      "bytes": 3168,
-      "sha256": "295dcebcd912772fb8709ceaf8b983c4155b8be2e77161f1d0fcfc91fbb7c2c0",
-      "git_blob": "87b88b812684ebc1e7e41fd25d8f17e1403834fa",
+      "bytes": 3964,
+      "sha256": "b4d17e922e82ed59b6b281c9547973e4d42d5846e92f21ebaa6fc59db3357cc1",
+      "git_blob": "4b022a21d3e4bba7477887c859a9db448c93dc75",
       "provenance": "suite_adapted",
       "upstream_blob": "971a818dcc5495156f7214dca9987c393be28c6e"
     },
@@ -768,13 +768,13 @@
       "upstream_blob": "3cea7627478fc5bc4b6ef6e4518a5e88e35cbc3f"
     },
     {
-      "provenance": "exact_upstream",
+      "provenance": "suite_adapted",
       "upstream_blob": "5a668fc00c0874b37bca51354128a60accbec4ab",
       "upstream_mode": "100644",
       "path": "sanguine-phase1/.agents/skills/sanguine-ascension-builder/SKILL.md",
-      "bytes": 5764,
-      "sha256": "02d05b130792279a6c48367aef99c17b08caa2e9a299a7540b263d63345a07e7",
-      "git_blob": "5a668fc00c0874b37bca51354128a60accbec4ab"
+      "bytes": 6657,
+      "sha256": "7af94cd3342117701f568879fb17caf458ffc5b7e581029b40dae149efc232d3",
+      "git_blob": "35329dc59dc95983278382870c225ba29eccdabf"
     },
     {
       "provenance": "exact_upstream",
@@ -790,18 +790,18 @@
       "upstream_blob": "7665c9e9a85a1b8f23f303146e5462d58f708050",
       "upstream_mode": "100644",
       "path": "sanguine-phase1/AGENTS.md",
-      "bytes": 5968,
-      "sha256": "7ebc5adbcb7063355c303223296ead89ad34d1dec8ab649dde7cd5e5362f8c8f",
-      "git_blob": "25cbfb688ae907052bf9d451c71eb21001008635"
+      "bytes": 6560,
+      "sha256": "bb2945ad7a2f4c3366646717cd4f3de3b4ef4c1106ca2952caed4cace59f6a7c",
+      "git_blob": "75c7a5ef9d7741433f449730e969e2e6dca3b2bc"
     },
     {
       "provenance": "suite_adapted",
       "upstream_blob": "f9b8ddc4d039fdef77b5da6cf389b69e02993295",
       "upstream_mode": "100644",
       "path": "sanguine-phase1/PROMPT_HERDR.md",
-      "bytes": 5609,
-      "sha256": "6641925949832d07cacef9186e91ad9bbb17cda325dcfffc6f803e714678073d",
-      "git_blob": "d22a7ffdb7bed0eb6bcc21dba01b1294d4ec1935"
+      "bytes": 6472,
+      "sha256": "b86bc422acf06350ceeb26e81367651e0ad1d7b416a20cfacaa88fb332d165cf",
+      "git_blob": "d0f5c5bab491424ba47fe1c48b420c96a9232bb7"
     },
     {
       "provenance": "suite_adapted",
@@ -815,9 +815,9 @@
     {
       "provenance": "suite_new",
       "path": "sanguine-phase1/SUITE_CHECKPOINT.md",
-      "bytes": 4304,
-      "sha256": "a768e2e4105cd66c9e384ce21176b55cf8ea788310e24adf7154116306b46d00",
-      "git_blob": "31b2c158b896182cf7856512be74d465db7240ef"
+      "bytes": 4578,
+      "sha256": "60327c190d663d06ff4b24fcdcf3a12fee13394cbcf0af6394e1ea8602190af5",
+      "git_blob": "6b2334d514fd63be0a787c104b134b361e2646f3"
     },
     {
       "provenance": "exact_upstream",
@@ -865,13 +865,13 @@
       "git_blob": "10e0076f090e2c530b641ec151da6f2041422cb5"
     },
     {
-      "provenance": "exact_upstream",
+      "provenance": "suite_adapted",
       "upstream_blob": "ab1acdf7d264cec740769c1cf4952787e0b26fb9",
       "upstream_mode": "100644",
       "path": "sanguine-phase1/docs/BUILD_METHODOLOGY.md",
-      "bytes": 9747,
-      "sha256": "ddf25f130863069ac30678c2494d9e991641dc942aaedb6652068946fd02fdb2",
-      "git_blob": "ab1acdf7d264cec740769c1cf4952787e0b26fb9"
+      "bytes": 10133,
+      "sha256": "88bdfaa9d6f89a70691f87d8afeecb1fd86d33e5f01ed62a64bed7d6db672ad4",
+      "git_blob": "1b25c0c8eb0010c8e49bc5d179c0393f7ff2f3ef"
     },
     {
       "provenance": "exact_upstream",
@@ -883,13 +883,13 @@
       "git_blob": "6ef85b31a18179c05edf78b90c53b535880b41f2"
     },
     {
-      "provenance": "exact_upstream",
+      "provenance": "suite_adapted",
       "upstream_blob": "07d6f8b4ffa05557e3b8b94530770c1cf0ee5caf",
       "upstream_mode": "100644",
       "path": "sanguine-phase1/docs/DECISIONS.md",
-      "bytes": 12744,
-      "sha256": "32296f87867e79692e71b863155396c51c56cc91b94fcf7c24ebbefab0adc9fd",
-      "git_blob": "07d6f8b4ffa05557e3b8b94530770c1cf0ee5caf"
+      "bytes": 12864,
+      "sha256": "7104a414f2b6686b39f150a664a2251a1723db81007f11f0703e9565d4833144",
+      "git_blob": "01bbb9e3b4088fe7df1a9e621f725a8c4a4ad665"
     },
     {
       "provenance": "exact_upstream",
@@ -910,13 +910,13 @@
       "git_blob": "344734949d751f1bef710b32b0151448cbda2e0e"
     },
     {
-      "provenance": "exact_upstream",
+      "provenance": "suite_adapted",
       "upstream_blob": "de84e95911dcdbaf5c427120be930f952ea5f079",
       "upstream_mode": "100644",
       "path": "sanguine-phase1/docs/HANDOFF.md",
-      "bytes": 22732,
-      "sha256": "8e8ff7c4c73bb1ba67906dc625ab95a9317ab9bf7a26b2e9d2766f107bf0da9a",
-      "git_blob": "de84e95911dcdbaf5c427120be930f952ea5f079"
+      "bytes": 23674,
+      "sha256": "4a1c9cd87fb7158b7b4dbf7382de9db27a9441802a19fd5ea614d7dab815eb0f",
+      "git_blob": "763a6d4f6e884d345ed9774dfa28f0ad0219b659"
     },
     {
       "provenance": "exact_upstream",
@@ -937,13 +937,13 @@
       "git_blob": "4aaf53f0fd5c87507cdc860487d51ad6b31b3ee5"
     },
     {
-      "provenance": "exact_upstream",
+      "provenance": "suite_adapted",
       "upstream_blob": "a5a1ae036a178ac8b0c9f05747bd6c25ecfb215c",
       "upstream_mode": "100644",
       "path": "sanguine-phase1/docs/ORCHESTRATION.md",
-      "bytes": 6944,
-      "sha256": "c8f90e734586f8c8a1ba0c1029cbb7a7163cd80146d53c4f7f59b75e5053c6d2",
-      "git_blob": "a5a1ae036a178ac8b0c9f05747bd6c25ecfb215c"
+      "bytes": 8047,
+      "sha256": "82fb4f4ca6a9f43a646ebd3572c63b904e0dd7bc38fa22846c6307430f9c526b",
+      "git_blob": "78b69808623c1c26e906f6f803a114bfba9d8ed0"
     },
     {
       "provenance": "exact_upstream",
@@ -1163,16 +1163,16 @@
     },
     {
       "path": "sanguine-phase2/.agents/skills/sanguine-phase2/SKILL.md",
-      "bytes": 508,
-      "sha256": "c0161a14e64b90f3df4696be3259d3b06d53fe9beaaf1983e04b6a989277b64d",
-      "git_blob": "2d8edd109590d606871c119082726a2b2b789353",
+      "bytes": 1121,
+      "sha256": "4766cfa5e11a46ea1e04bc955a696681f90e31d53b672215d99df0e640db8f5d",
+      "git_blob": "c94b93ca666df380d294dc4851d6ccc078f42f2e",
       "provenance": "suite_new"
     },
     {
       "path": "sanguine-phase2/AGENTS.md",
-      "bytes": 723,
-      "sha256": "64a67b70403a2d3e8c23aef30dbbe12da5ce1f1c3fce036f4d32e5e87ac85391",
-      "git_blob": "f160f3221529c95d1103cdc8e1c7ebf0ace67cb3",
+      "bytes": 1190,
+      "sha256": "3842b39dc8dd74d5e02f8a5b79c0d823d75ae204c045330ecb9cbd8505ec2c04",
+      "git_blob": "04541ba7d8643f95fd6da51eeb9af3386d7bfc7b",
       "provenance": "suite_adapted",
       "upstream_blob": "7665c9e9a85a1b8f23f303146e5462d58f708050"
     },
@@ -1186,9 +1186,9 @@
     },
     {
       "path": "sanguine-phase2/START.md",
-      "bytes": 638,
-      "sha256": "68e9df746658e51cd240d0df7867abcbc9996231b0d65fd22e9d4fa3a8e3ebc0",
-      "git_blob": "486331890ec9a932b7e30c2f3775404b3778e9bf",
+      "bytes": 1458,
+      "sha256": "0006cd286762dad197b883aef3a2b7fce3a5d9b3a9956ae2ffef9242d216528e",
+      "git_blob": "885d801d3cbf05ce564127875edc977517cc4a80",
       "provenance": "suite_new"
     },
     {
@@ -1239,11 +1239,19 @@
     },
     {
       "path": "shared/CONTRACTS.md",
-      "bytes": 1889,
-      "sha256": "c1deb152f5f62ec920c27e864004142eeb0e96036159943e74bebf05cf2c02f6",
-      "git_blob": "ee23e0086d9eff603b1dd55e53c6909646a84ae4",
+      "bytes": 2228,
+      "sha256": "19727fa14a0a51c62dc25b59d94dc09566ec09da23a297504a5f0d0e9f8698a3",
+      "git_blob": "fe287fbcd897fb720aee7b69b99a22c427501e9b",
+      "provenance": "suite_new"
+    },
+    {
+      "path": "shared/ORCHESTRATION.md",
+      "bytes": 8406,
+      "sha256": "e463fc19cf21b94912c46df9abf6d1cfde3c576ad99cd8154dad714f72dc0eec",
+      "git_blob": "3a7574152b6c4d872f7d2ec2307f7a3b49d601e0",
       "provenance": "suite_new"
     }
   ],
-  "suite_update": "Phase 1 checkpoint pinned; Phase 2 separate; no upstream branches merged or modified"
+  "suite_update": "Owner orchestration policy: no fixed max workers, Astra 6.3 High direct visual/3D/Blockbench/VFX; rules/skill/methodology only, runtime/evidence unchanged",
+  "orchestration_policy": "shared/ORCHESTRATION.md"
 }

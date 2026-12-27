@@ -1,5 +1,5 @@
 # Nano Banana 3 — art studies
-Generate one study at a time; save chosen outputs into references/kinetic/approved/ в корне общего repo ONLY after approval. Keep the existing Blockbench geometry as truth, artwork as material/VFX reference. Do not feed all images indiscriminately. Exact filenames and notes in [index](../references/INDEX.md). English prompts ready to paste. Do not attach any movie stills; original energy language.
+Each independent study has one clear input/output; multiple studies may be assigned in parallel to independent workers; save chosen outputs into references/kinetic/approved/ в корне общего repo ONLY after approval. Keep the existing Blockbench geometry as truth, artwork as material/VFX reference. Do not feed all images indiscriminately. Exact filenames and notes in [index](../references/INDEX.md). English prompts ready to paste. Do not attach any movie stills; original energy language.
 
 ## 01 / Reserve phase sheet (primary design)
 **Attach:** the four Blockbench screenshots (02.37.41–02.38.09) as model truth; final Combining_armor_concept_references_8087e9a4 (1).webp for accepted gold and magenta-violet energy placement. 

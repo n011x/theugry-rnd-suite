@@ -1,8 +1,10 @@
 # Методология разработки · Pactbound / Phase 1
 
+> Политика suite: [ORCHESTRATION](../../shared/ORCHESTRATION.md) — нет фиксированного потолка числа независимых воркеров; Astra 6.3 High непосредственно выполняет 3D/Blockbench/VFX. Исторические назначения моделей/координатора уступают этой политике; технические gates и контракты сохраняются.
+
 ## C00 — Discovery / baseline (первый обязательный этап)
 - Изучить Common/Studio и фактически установленную версию Minecraft/NeoForge/Java/Ars и аддонов, их лицензии, pack.lock, layering resource packs / renderer, текущие модели и item transforms, GUI textures, native keybinds/input, mana state sources, dynamic labels. Снять реальные screenshots (инвентарь, рука от 1/3 лица, spellbook editor/selector, Scribe's Table, mana states) с версией/GUI scale, baseline FPS/MSPT. Отметить каждую verified native feature и unknown отдельно. Не использовать generated scene как evidence.
-- Разделить работы: book art owner, registry/UI asset owner, client engineering owner, independent QA; назначить единственного владельца shared render/input. Scope/lock/commit зафиксировать. Уточнить реальный Blockbench MCP handshake, не менять конфиг.
+- Разделить работы на независимо масштабируемые команды: Astra 6.3 High book/3D/Blockbench/texture/VFX, UI visual, Gemini Neon registry/UI engineering, client engineering, integration и independent QA. Назначить writer конкретных shared render/input файлов, а не ограничивать число воркеров. Scope/lock/commit зафиксировать. Уточнить реальный Blockbench MCP handshake, не менять конфиг.
 - C01 и C02 asset work можно вести параллельно после C00; книгами заниматься сразу после native baseline.
 
 ## C01 — Registry & UI inventory
@@ -11,7 +13,7 @@
 - Проверить support icon size, alpha, texture atlas, localization, scroll and accessibility. Missing/unknown sprite: original native fallback, запись в отчёт, no placeholder on production.
 
 ## C02 — Blockbench-first / art production
-- Обязательный workflow docs/BLOCKBENCH.md; старт с Novice как pilot. Создать оригинальные masters .bbmodel + 1024×1024 texture, UV and previews. Сначала geometry silhouette, потом материал, проверка углов; после независимого review пилота сделать Mage и Archmage той же canonical family. Owner-approved concepts не требуют повторной генерации. Владелец проверяет визуальную точность готового результата на итоговом gate, не блокировать discovery/asset production на повторном утверждении арта.
+- Обязательный workflow docs/BLOCKBENCH.md; старт с Novice как pilot. Создать оригинальные masters .bbmodel + 1024×1024 texture, UV and previews. Сначала geometry silhouette, потом материал, проверка углов; подготовка независимых ассетов, registry и UI идёт параллельно; после независимого review пилота разные Astra High воркеры делают Mage и Archmage параллельно той же canonical family. Owner-approved concepts не требуют повторной генерации. Владелец проверяет визуальную точность готового результата на итоговом gate, не блокировать discovery/asset production на повторном утверждении арта.
 - UI art из согласованных PNG как reference only: отдельные transparent sprites, alpha/states/backgrounds/vector or pixel editable source, 9-slice/scale only if verified. No baked texts. Светящиеся детали строго контролировать. Разделить frames/selected/unavailable (только real)/empty/fill. Подготовить native-size exports and high-res editable source.
 - В каждом случае фиксировать path, input reference hash, output hashes, author, target renderer, native fallback.
 

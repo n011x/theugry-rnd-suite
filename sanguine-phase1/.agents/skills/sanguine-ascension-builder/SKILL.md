@@ -3,9 +3,11 @@ name: sanguine-ascension-builder
 description: Use when developing, reviewing, testing or debugging the Sanguine Ascension Witchery addon in THEUGRY, including native blood/healing hooks, cane escrow, aura movement and projectiles, fall damage, optional render bridges, or staging/build handoff.
 ---
 
+> Политика suite: [ORCHESTRATION](../../../../shared/ORCHESTRATION.md) — нет фиксированного потолка числа независимых воркеров; Astra 6.3 High непосредственно выполняет 3D/Blockbench/VFX. Исторические назначения моделей/координатора уступают этой политике; технические gates и контракты сохраняются.
+
 # Sanguine Ascension builder
 
-**Principle:** extend native Witchery; do not create a second vampire system. Treat every approved number as a prototype contract to test, not proof of a working feature. Gate 00 before implementation. Locate the project root containing AGENTS.md and docs; otherwise stop.
+**Principle:** extend native Witchery; do not create a second vampire system. Treat every approved number as a prototype contract to test, not proof of a working feature. Gate 00 before initial implementation; resume from accepted checkpoint, not repeat Gate 00 unnecessarily. In suite, Astra 6.3 High directly performs 3D/Blockbench/animation/VFX; Gemini Neon engineering/QA. Existing Vlad coordinator dispatches any number of independent scoped workers. Locate the project root containing AGENTS.md and docs; otherwise stop.
 
 ## Read in this order
 
@@ -24,7 +26,7 @@ description: Use when developing, reviewing, testing or debugging the Sanguine A
 | Cane | range 15 outbound, original item/charge and native drink, one legal direct HP-damaging hit; mob +150, player +300, cap600, commit once on settle, no return hit/double native harvest; full inventory/death/relog/crash escrow. |
 | Regen | 3600=12 drops, 100HP total by 36/HP; target 8/4/3t then L10 3/2t 4 hearts/s. No second heal call, change native heal-only threshold/debit atomically, no changing global 75/hunger/sun; native75/RNG fallback, compare A/B/C/D. |
 | Silver | verified genuine direct sword ID ×2, Fire Aspect ×3 total direct (not ×4/+ ×2), native burn ×2 separately; measure TTK and other effects. |
-| Visuals | existing Crimson Court armor/cane, no geometry copy or replacement. Observer subdued red armor glow; caster dark-red wave behind hotbar; foreign dark blur vignette, no real suffocation; heart overlay actual applied healing, no new FOV. No field ring/dome/circle; reject any image with visible boundary. Independent optional Velocity/Crimson Court client bridges. Steadfast standalone not bundled. |
+| Visuals | existing Crimson Court armor/cane, no geometry copy or replacement. Observer dim armor glow plus approved D11 moving dark-crimson magical flame from chest ruby following body/pose; no real fire; caster dark-red wave behind hotbar; foreign dark blur vignette, no real suffocation; heart overlay actual applied healing, no new FOV. No field ring/dome/circle; reject any image with visible boundary. Independent optional Velocity/Crimson Court client bridges. Steadfast standalone not bundled. |
 
 ## Complete one ticket
 - Lock inputs: feature + D-ID, branch/worktree, allowed paths, pinned hashes, verified hook evidence; if missing -> baseline spike/blocked, not production implementation.
@@ -36,5 +38,5 @@ description: Use when developing, reviewing, testing or debugging the Sanguine A
 - “The demo works” without exact profile/tests → mark unverified; no deploy.
 - “Immortality can handle fall” → FIRE_RESISTANCE edge and real absorption ordering; only fall-only floor, never generic resurrection.
 - “Self immunity” → 15% self movement slow, own projectile exemption only a proposed policy; never ignore foreign permitted effects.
-- “Nice-looking aura ring” → reject; outside appearance only subdued armor emission, no geometry. Do not convert generated screenshot into gameplay texture or copy source model.
+- “Nice-looking aura ring” → reject; outside appearance follows D11: subdued armor emission and local body-attached magical flame, no visible field boundary geometry. Do not convert generated screenshot into gameplay texture or copy source model.
 - “Use quick broad mixin/duplicate blood” → narrow vetted hook or block. No hard client dependency on server. No inferred registry IDs, unapproved GitLab edits, upstream code/assets or direct SSH.

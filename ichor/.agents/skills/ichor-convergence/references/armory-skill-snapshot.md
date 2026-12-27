@@ -1,4 +1,6 @@
 ---
+
+> Политика suite: [ORCHESTRATION](../../../../../shared/ORCHESTRATION.md) — нет фиксированного потолка числа независимых воркеров; Astra 6.3 High непосредственно выполняет 3D/Blockbench/VFX. Исторические назначения моделей/координатора уступают этой политике; технические gates и контракты сохраняются.
 name: theugry-armor-builder
 description: Реконструировать утверждённые авторские арты экипировки THEUGRY в редактируемые модели Minecraft с помощью существующего Blockbench MCP. Use for stock armor overhaul, cuboid modeling, armor rig/group hierarchy, UV mapping, pixel-art painting, per-slot export, reference-aligned visual QA, and leather, chainmail, iron, golden, diamond or netherite armor reconstruction.
 ---
